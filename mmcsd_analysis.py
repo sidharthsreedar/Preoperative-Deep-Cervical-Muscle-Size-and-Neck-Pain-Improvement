@@ -96,6 +96,7 @@ RQS = ["RQ1", "RQ2", "RQ3", "RQ4"]
 LAB = {"RQ1": "MFSS fatty infiltration", "RQ2": "Deep flexor to deep extensor CSA ratio",
        "RQ3": "MFSS CSA asymmetry", "RQ4": "Extensor group CSA asymmetry",
        "mfss_csa": "MFSS CSA", "flex_csa": "Longus colli and capitis CSA"}
+RQNAME = {k: f"Research Question {k[-1]}" for k in RQS}                     # labels used in output files
 MU = {k: im[k].mean() for k in LAB}; SD = {k: im[k].std() for k in LAB}   # standardize to imaging cohort
 
 def fit(df, x, cov=COV, y="met", extra=()):
@@ -182,7 +183,7 @@ for k in RQS + ["mfss_csa", "flex_csa"]:
 say("  Variance inflation factors:")
 for k in RQS:
     X = sm.add_constant(im[[k] + COV].astype(float))
-    say(f"    {k}: " + ", ".join(f"{c} {variance_inflation_factor(X.values, i):.2f}" for i, c in enumerate(X.columns) if c != "const"))
+    say(f"    {RQNAME[k]} ({LAB[k]}): " + ", ".join(f"{RQNAME.get(c, c)} {variance_inflation_factor(X.values, i):.2f}" for i, c in enumerate(X.columns) if c != "const"))
 say(f"  Syndrome in imaging cohort: neither {((im.myelopathy==0)&(im.radiculopathy==0)).sum()}, both {((im.myelopathy==1)&(im.radiculopathy==1)).sum()}")
 say("  Shapiro-Wilk:")
 for k in RQS + ["mfss_csa", "flex_csa"]:
@@ -224,7 +225,8 @@ SPEC = [("Primary model", lambda k: fit(im, k)),
         (">=50% reduction in VAS", lambda k: fit(im, k, y="met50")),
         ("Combined coded as ACDF", lambda k: fit(im, k, cov=["accf_only"] + BASE)),
         ("Combined as separate category", lambda k: fit(im, k, cov=["accf_only", "combined"] + BASE)),
-        ("Combined excluded", lambda k: fit(im[im.approach != 3], k, cov=["accf_only"] + BASE))]
+        ("Combined excluded", lambda k: fit(im[im.approach != 3], k, cov=["accf_only"] + BASE)),
+        ("All four measures in one model (mutual adjustment)", lambda k: fit(im, k, extra=[x for x in RQS if x != k]))]
 rows = []
 for name, f in SPEC:
     res = {k: f(k) for k in RQS}
@@ -241,7 +243,7 @@ for k in RQS:
     boot[k] = (np.percentile(ors, 2.5), np.percentile(ors, 97.5), len(ors))
 rows.append([f"Bootstrap 95% CI ({B} resamples)", len(im), int((im.met == 0).sum())] +
             sum([[f"({boot[k][0]:.2f}-{boot[k][1]:.2f})", "-"] for k in RQS], []))
-T3 = pd.DataFrame(rows, columns=["Analysis", "n", "Events"] + sum([[f"{k} OR (95% CI)", f"{k} P"] for k in RQS], []))
+T3 = pd.DataFrame(rows, columns=["Analysis", "n", "Events"] + sum([[f"{RQNAME[k]} OR (95% CI)", f"{RQNAME[k]} P"] for k in RQS], []))
 say(T3.to_string(index=False)); T3.to_csv(os.path.join(OUT, "table3.csv"), index=False)
 say(f"  Combined ACDF+ACCF in imaging cohort: {int((im.approach == 3).sum())} (full cohort {int((d.approach == 3).sum())})")
 

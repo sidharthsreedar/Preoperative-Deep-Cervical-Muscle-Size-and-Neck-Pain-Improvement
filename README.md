@@ -2,6 +2,8 @@
 
 Data and analysis code for a secondary analysis of the public Multi-Modal and Multi-View Cervical Spondylosis Dataset (MMCSD). The question is whether preoperative deep cervical muscle measures on MRI are associated with a clinically important improvement in neck pain one year after anterior cervical discectomy and fusion (ACDF) or anterior cervical corpectomy and fusion (ACCF).
 
+Muscles were segmented automatically with [MuscleMap](https://github.com/MuscleMap/MuscleMap), an open-source deep-learning toolbox for quantitative muscle MRI (McKay et al., *J Imaging* 2024;10:262, doi:10.3390/jimaging10110262). Its cervical model (Weber et al., *Sci Rep* 2021;11:16567, doi:10.1038/s41598-021-95972-x) labels seven muscle groups on each side. The research questions use the multifidus/semispinalis cervicis (MFSS), longus colli/capitis, semispinalis capitis and splenius capitis labels; the exploratory analyses use all seven. Vertebral, disc and spinal cord volumes came from TotalSegmentator MRI 2.13.0 (exploratory analyses only).
+
 Running `mmcsd_analysis.py` reproduces every statistic in the manuscript: Tables 1–3, the model checks, the outlier review, the sensitivity analyses, and the exploratory analyses.
 
 ## Reproduce the results
@@ -23,6 +25,8 @@ The reported results were produced with Python 3.13, pandas 3.0, NumPy 2.5, SciP
 | `data/SPONDY_MASTER_DATASET.csv` | One row per patient (n = 277): clinical variables and preoperative MRI measures (MuscleMap muscle volume, cross-sectional area (CSA) and intramuscular fat for 7 muscle groups, left and right; TotalSegmentator vertebral, disc and cord volumes; spinal canal measures with QC flags) |
 | `results/` | Output of `mmcsd_analysis.py` |
 | `upstream/` | Image-processing scripts and intermediate files that produced the imaging columns of the master dataset. See [`upstream/UPSTREAM.md`](upstream/UPSTREAM.md) |
+| `ethics/PIDN_2026-003_IRB_Exemption.pdf` | Life West IRB determination of exemption (see Ethics below) |
+| `qc/make_qc_overlays.py`, `qc/qc_rater.html` | Tools for visual quality control of the MuscleMap segmentations: one image per patient (plain slices above outlined slices) and a browser page for rating each one |
 | `figures/make_figure2_segmentation.py` | Builds Figure 2 (MuscleMap outlines on axial T2). It needs the MMCSD images and MuscleMap masks, which are not stored here |
 
 The analysis script re-derives age, VAS, syndrome, surgical approach and levels fused from the original repository file and checks them against the master dataset. Section 1 of the log reports 0 mismatches.
@@ -49,10 +53,10 @@ The MMCSD is licensed under [Creative Commons Attribution 4.0 International (CC 
   - myelopathy
   - radiculopathy
 - **Imaging measures:** standardized to the mean and SD of the imaging cohort (n = 250), so odds ratios are per 1 SD.
-  - RQ1: mean of left and right multifidus/semispinalis cervicis (MFSS) intramuscular fat.
-  - RQ2: flexor to extensor ratio, (left + right longus colli/capitis CSA) / (left + right MFSS CSA), using mean CSA across slices.
-  - RQ3: MFSS CSA asymmetry, |L − R| / [(L + R)/2].
-  - RQ4: the same asymmetry formula applied to summed MFSS, semispinalis capitis and splenius capitis CSA.
+  - Research Question 1: mean of left and right multifidus/semispinalis cervicis (MFSS) intramuscular fat.
+  - Research Question 2: flexor to extensor ratio, (left + right longus colli/capitis CSA) / (left + right MFSS CSA), using mean CSA across slices.
+  - Research Question 3: MFSS CSA asymmetry, |L − R| / [(L + R)/2].
+  - Research Question 4: extensor group CSA asymmetry, the same formula applied to summed MFSS, semispinalis capitis and splenius capitis CSA.
 - **Significance:** Bonferroni α = 0.0125 for the 4 research questions and α = 0.0024 for the 21 exploratory asymmetry indices.
 
 ## Known limitations of the data and pipeline
@@ -68,7 +72,7 @@ The MMCSD is licensed under [Creative Commons Attribution 4.0 International (CC 
 Scripts in `upstream/` are included exactly as they were run, so their hard-coded paths point to folders on the original workstation.
 
 ## Ethics
-This analysis of de-identified public data was determined exempt by the Life Chiropractic College West IRB (PIDN 2026-003.irb).
+This analysis of de-identified public data was determined exempt by the Life Chiropractic College West Institutional Review Board on July 17, 2026, under 45 CFR 46.101(b), Exemption Category 4 (PIDN 2026-003.irb). The determination letter is in `ethics/`; it lists the study under its working title, "Predictions of Surgical Failure in Cervical Spondylotic Myelopathy." The original MMCSD data collection was approved by the Chinese PLA General Hospital ethics committee (IRB S2024-144-01).
 
 ## Contact
 Sidharth Sreedar
