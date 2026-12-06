@@ -16,12 +16,12 @@
 | Rebuilt vs original | 0.001 | 0.007 | 0.079 | 18% |
 | Rebuilt, seed 0 vs seed 1 (same script, 80 patients) | 0.000 | 0.006 | 0.038 | 55% |
 
-The differences from the original are the same order as the run-to-run variation of k-means itself. Every IMF column correlates with the original at r ≥ 0.99. For mean MFSS IMF (RQ1), r = 0.9998 and the mean absolute difference is 0.002.
+The differences from the original are the same order as the run-to-run variation of k-means itself. Every IMF column correlates with the original at r ≥ 0.99. For mean MFSS IMF (Research Question 1), r = 0.9998 and the mean absolute difference is 0.002.
 
 ## Effect on study results (full analysis rerun with the rebuilt values)
-- **RQ1, MFSS fatty infiltration:** OR 1.02 (0.71–1.46), P = 0.918; the original was P = 0.928.
-- **RQ2–RQ4 and the component models:** identical, because they use size measures only.
-- **Table 3:** RQ1 entries change by at most 0.01 in the OR; the RQ2–RQ4 entries are identical.
+- **Research Question 1, MFSS fatty infiltration:** OR 1.02 (0.71–1.46), P = 0.918; the original was P = 0.928.
+- **Research Questions 2–4 and the component models:** identical, because they use size measures only.
+- **Table 3:** Research Question 1 entries change by at most 0.01 in the OR; the Research Question 2–4 entries are identical.
 - **Table 1:** median MFSS fatty infiltration is 0.225 rebuilt vs 0.223 original.
 - **Exploratory IMF asymmetry indices:** remain null; the smallest P is 0.123, with a Bonferroni α of 0.0024.
 
