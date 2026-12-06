@@ -1,0 +1,171 @@
+Python 3.13.16 | pandas 3.0.5 | numpy 2.5.3 | scipy 1.18.1 | statsmodels 0.15.0
+
+==============================================================================
+1. Data checks (master dataset vs original repository file)
+==============================================================================
+  Age            mismatches: 0
+  vas_pre        mismatches: 0
+  vas_post       mismatches: 0
+  myelopathy     mismatches: 0
+  radiculopathy  mismatches: 0
+  n_levels       mismatches: 0
+  accf == (approach == 2) for all rows: True
+  sex coding: female = repository code 2 (codebook). Female n = 128 of 277
+  VAS recorded as integers: True -> >=2.6 and >=3 thresholds classify identically: True
+
+==============================================================================
+2. Descriptive statistics (Table 1)
+==============================================================================
+  Full cohort n = 277; met MCID 214 (77.3%), did not 63
+  Imaging cohort n = 250; met MCID 194 (77.6%), did not 56
+                                   Characteristic             Overall            Met MCID   Did not meet MCID     P
+                                Age, y, mean ± SD         54.9 ± 10.6         55.1 ± 10.8          54.3 ± 9.8 0.582
+                                  Male sex, n (%)          149 (53.8)          111 (51.9)           38 (60.3) 0.299
+                         Surgical approach, n (%)                                                             0.761
+                                             ACDF          229 (82.7)          178 (83.2)           51 (81.0)      
+                                             ACCF           37 (13.4)           27 (12.6)           10 (15.9)      
+                           Combined ACDF and ACCF            11 (4.0)             9 (4.2)             2 (3.2)      
+                       Presenting syndrome, n (%)                                                             0.516
+                                  Myelopathy only          131 (47.3)          106 (49.5)           25 (39.7)      
+                               Radiculopathy only          122 (44.0)           90 (42.1)           32 (50.8)      
+                                             Both            23 (8.3)            17 (7.9)             6 (9.5)      
+                                          Neither             1 (0.4)             1 (0.5)             0 (0.0)      
+                          Levels fused, mean ± SD         1.95 ± 0.78         1.97 ± 0.77         1.86 ± 0.78 0.267
+                      Preoperative VAS, mean ± SD         4.43 ± 1.79         4.59 ± 1.86         3.87 ± 1.40 0.002
+                          One-year VAS, mean ± SD         0.94 ± 1.65         0.36 ± 0.93         2.92 ± 2.01      
+                Preoperative MRI available, n (%)          250 (90.3)          194 (90.7)           56 (88.9) 0.862
+Preoperative MRI measures (n = 250), median (IQR)                                                                  
+           Deep flexor to deep extensor CSA ratio 0.182 (0.166-0.199) 0.180 (0.164-0.198) 0.187 (0.171-0.201) 0.044
+                                         MFSS CSA 706.5 (623.2-814.4) 716.9 (632.4-822.0) 693.0 (602.5-774.9) 0.124
+                     Longus colli and capitis CSA 130.9 (114.7-145.7) 130.6 (115.3-145.3) 133.5 (113.9-146.9) 0.735
+                          MFSS fatty infiltration 0.223 (0.192-0.263) 0.220 (0.193-0.262) 0.235 (0.190-0.264) 0.747
+                               MFSS CSA asymmetry 0.080 (0.038-0.133) 0.078 (0.038-0.128) 0.085 (0.043-0.146) 0.617
+                     Extensor group CSA asymmetry 0.041 (0.018-0.079) 0.039 (0.018-0.079) 0.046 (0.018-0.079) 0.614
+
+  MCID met, imaging vs no imaging: 77.6% vs 74.1% (chi-square P = 0.862)
+  Floor effect: baseline VAS = 3 in 135 of 277; MCID met 68.9% at VAS = 3 vs 85.2% at VAS > 3
+
+==============================================================================
+3. Primary models (Table 2): logistic regression, OR per 1 SD, adjusted for corp, Age, female, n_levels, myelopathy, radiculopathy
+==============================================================================
+  Bonferroni alpha for 4 research questions = 0.0125
+  MFSS fatty infiltration                  OR 1.02 (0.71-1.46), P = 0.928, n = 250, events = 56
+  Deep flexor to deep extensor CSA ratio   OR 0.64 (0.45-0.90), P = 0.010, n = 250, events = 56
+  MFSS CSA asymmetry                       OR 0.96 (0.71-1.29), P = 0.778, n = 250, events = 56
+  Extensor group CSA asymmetry             OR 1.02 (0.75-1.39), P = 0.906, n = 250, events = 56
+  MFSS CSA                                 OR 1.80 (1.12-2.89), P = 0.016, n = 250, events = 56
+  Longus colli and capitis CSA             OR 0.92 (0.64-1.34), P = 0.680, n = 250, events = 56
+  Unadjusted ratio comparison: Mann-Whitney P = 0.044, Welch P = 0.022
+
+  MCID by quartile of the flexor:extensor ratio (Figure 3)
+   Q1: ratio 0.11-0.17  54/63 = 85.7%  (Wilson 95% CI 75.0-92.3)
+   Q2: ratio 0.17-0.18  48/62 = 77.4%  (Wilson 95% CI 65.6-86.0)
+   Q3: ratio 0.18-0.20  47/62 = 75.8%  (Wilson 95% CI 63.8-84.8)
+   Q4: ratio 0.20-0.28  45/63 = 71.4%  (Wilson 95% CI 59.3-81.1)
+   Unadjusted P for trend across quartiles = 0.060
+
+==============================================================================
+4. Model checks
+==============================================================================
+  Box-Tidwell (x*ln(x) term added to the adjusted model):
+    MFSS fatty infiltration                  P = 0.502
+    Deep flexor to deep extensor CSA ratio   P = 0.716
+    MFSS CSA asymmetry                       P = 0.921
+    Extensor group CSA asymmetry             P = 0.168
+    MFSS CSA                                 P = 0.304
+    Longus colli and capitis CSA             P = 0.107
+  Variance inflation factors:
+    RQ1: RQ1 1.47, corp 1.09, Age 1.43, female 1.07, n_levels 1.08, myelopathy 3.59, radiculopathy 3.62
+    RQ2: RQ2 1.13, corp 1.09, Age 1.05, female 1.12, n_levels 1.10, myelopathy 3.58, radiculopathy 3.59
+    RQ3: RQ3 1.02, corp 1.09, Age 1.05, female 1.02, n_levels 1.08, myelopathy 3.59, radiculopathy 3.63
+    RQ4: RQ4 1.02, corp 1.09, Age 1.05, female 1.04, n_levels 1.08, myelopathy 3.59, radiculopathy 3.59
+  Syndrome in imaging cohort: neither 1, both 20
+  Shapiro-Wilk:
+    MFSS fatty infiltration                  P = 0.173
+    Deep flexor to deep extensor CSA ratio   P = 0.625
+    MFSS CSA asymmetry                       P = <0.001
+    Extensor group CSA asymmetry             P = <0.001
+    MFSS CSA                                 P = 0.059
+    Longus colli and capitis CSA             P = 0.319
+  Mann-Whitney vs Welch (met vs did not meet):
+    MFSS fatty infiltration                  MW P = 0.747  Welch P = 0.941
+    Deep flexor to deep extensor CSA ratio   MW P = 0.044  Welch P = 0.022
+    MFSS CSA asymmetry                       MW P = 0.617  Welch P = 0.686
+    Extensor group CSA asymmetry             MW P = 0.614  Welch P = 0.853
+    MFSS CSA                                 MW P = 0.124  Welch P = 0.143
+    Longus colli and capitis CSA             MW P = 0.735  Welch P = 0.679
+
+==============================================================================
+5. Outlier review
+==============================================================================
+  1.5xIQR flags, MFSS fatty infiltration: IDs []
+  1.5xIQR flags, Deep flexor to deep extensor CSA ratio: IDs [77, 160, 176]
+  1.5xIQR flags, MFSS CSA asymmetry: IDs [54, 63, 120, 160, 191, 249]
+  1.5xIQR flags, Extensor group CSA asymmetry: IDs [40, 63, 195, 254]
+ ID  Vol_Longus_Colli_L_mm3  AI_CSA_Longus_Colli  AI_Vol_Longus_Colli  n_compressed_positions  asym_IMF_Multifidus_Semispinalis_Cervicis  qc_any_flag
+ 79             2471.546074             4.913748           103.640589                    16.0                                   0.101231          1.0
+152             3151.822271             0.028197             0.028197                    26.0                                   0.024157          0.0
+163             6086.887957             1.493906             1.493906                    87.0                                   0.055707          0.0
+237              886.957602             6.357562           115.852048                    43.0                                   0.131330          0.0
+  Smallest left longus colli volumes: [887.0, 1672.5, 1723.8]
+  Median compressed positions: 21
+  Largest MFSS IMF asymmetry (ID: value): [(237, 0.131), (79, 0.101), (167, 0.088)]
+  qc_canal_implausible: 21
+  qc_cord_vol_outlier: 3
+  qc_occupation_ceiling: 1
+  qc_any_flag: 25
+  qc_mscc_saturated: 250 of 250 (MSCC unusable; not analyzed)
+  Sensitivity cohort after excluding outliers and QC failures: n = 222 (outlier ID 79 also failed QC; 25 + 3 = 28)
+
+==============================================================================
+6. Sensitivity analyses (Table 3)
+==============================================================================
+                         Analysis   n  Events  RQ1 OR (95% CI) RQ1 P  RQ2 OR (95% CI) RQ2 P  RQ3 OR (95% CI) RQ3 P  RQ4 OR (95% CI) RQ4 P
+                    Primary model 250      56 1.02 (0.71-1.46) 0.928 0.64 (0.45-0.90) 0.010 0.96 (0.71-1.29) 0.778 1.02 (0.75-1.39) 0.906
+    Adjusted for preoperative VAS 250      56 1.00 (0.70-1.45) 0.980 0.61 (0.44-0.87) 0.006 1.00 (0.74-1.36) 0.987 1.03 (0.76-1.41) 0.833
+                 Baseline VAS > 3 129      20 1.10 (0.64-1.88) 0.729 0.50 (0.28-0.90) 0.020 1.14 (0.68-1.92) 0.618 0.81 (0.51-1.30) 0.383
+Outliers and QC failures excluded 222      50 1.11 (0.76-1.64) 0.584 0.63 (0.44-0.90) 0.012 0.92 (0.67-1.27) 0.615 1.01 (0.73-1.39) 0.959
+           >=50% reduction in VAS 250      36 0.84 (0.55-1.29) 0.438 0.53 (0.35-0.81) 0.003 1.12 (0.77-1.64) 0.555 0.96 (0.66-1.39) 0.822
+           Combined coded as ACDF 250      56 1.02 (0.71-1.46) 0.920 0.64 (0.45-0.90) 0.010 0.96 (0.71-1.29) 0.770 1.02 (0.75-1.39) 0.916
+    Combined as separate category 250      56 1.02 (0.71-1.46) 0.918 0.64 (0.45-0.90) 0.010 0.96 (0.71-1.29) 0.770 1.02 (0.74-1.39) 0.919
+                Combined excluded 240      54 1.02 (0.71-1.46) 0.930 0.64 (0.45-0.90) 0.011 0.95 (0.71-1.29) 0.764 1.00 (0.73-1.38) 0.984
+Bootstrap 95% CI (2000 resamples) 250      56      (0.69-1.46)     -      (0.42-0.91)     -      (0.70-1.34)     -      (0.74-1.41)     -
+  Combined ACDF+ACCF in imaging cohort: 10 (full cohort 11)
+
+==============================================================================
+7. Exploratory analyses (Mann-Whitney U, met vs did not meet MCID)
+==============================================================================
+  21 left-right asymmetry indices; Bonferroni alpha = 0.0024
+    asym_IMF_Semispinalis_Capitis                 P = 0.165
+    asym_IMF_Multifidus_Semispinalis_Cervicis     P = 0.213
+    asym_Vol_Longus_Colli                         P = 0.275
+    asym_CSA_Trapezius                            P = 0.279
+    asym_IMF_Longus_Colli                         P = 0.310
+    asym_Vol_Multifidus_Semispinalis_Cervicis     P = 0.336
+    asym_CSA_Levator_Scapulae                     P = 0.352
+    asym_IMF_SCM                                  P = 0.465
+    asym_Vol_Splenius_Capitis                     P = 0.491
+    asym_CSA_Splenius_Capitis                     P = 0.491
+    asym_CSA_Multifidus_Semispinalis_Cervicis     P = 0.617
+    asym_Vol_SCM                                  P = 0.683
+    asym_Vol_Levator_Scapulae                     P = 0.694
+    asym_Vol_Trapezius                            P = 0.733
+    asym_CSA_Longus_Colli                         P = 0.735
+    asym_CSA_Semispinalis_Capitis                 P = 0.813
+    asym_IMF_Levator_Scapulae                     P = 0.818
+    asym_CSA_SCM                                  P = 0.840
+    asym_IMF_Splenius_Capitis                     P = 0.846
+    asym_IMF_Trapezius                            P = 0.882
+    asym_Vol_Semispinalis_Capitis                 P = 0.897
+  Canal, cord and vertebral/disc volume measures:
+    mean_occupation_ratio                         P = 0.532
+    global_occupation_ratio                       P = 0.799
+    min_canal_diam_mm                             P = 0.430
+    mean_canal_diam_mm                            P = 0.390
+    n_compressed_positions                        P = 0.478
+    total_canal_vol_mm3                           P = 0.400
+    Total_Spinal_Cord_Vol_mm3                     P = 0.189
+    Total_Vertebrae_Vol_mm3                       P = 0.094
+    Total_Disc_Vol_mm3                            P = 0.697
+
+Done.

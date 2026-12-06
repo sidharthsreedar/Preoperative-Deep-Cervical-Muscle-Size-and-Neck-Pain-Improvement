@@ -1,0 +1,23 @@
+Characteristic,Overall,Met MCID,Did not meet MCID,P
+"Age, y, mean ± SD",54.9 ± 10.6,55.1 ± 10.8,54.3 ± 9.8,0.582
+"Male sex, n (%)",149 (53.8),111 (51.9),38 (60.3),0.299
+"Surgical approach, n (%)",,,,0.761
+   ACDF,229 (82.7),178 (83.2),51 (81.0),
+   ACCF,37 (13.4),27 (12.6),10 (15.9),
+   Combined ACDF and ACCF,11 (4.0),9 (4.2),2 (3.2),
+"Presenting syndrome, n (%)",,,,0.516
+   Myelopathy only,131 (47.3),106 (49.5),25 (39.7),
+   Radiculopathy only,122 (44.0),90 (42.1),32 (50.8),
+   Both,23 (8.3),17 (7.9),6 (9.5),
+   Neither,1 (0.4),1 (0.5),0 (0.0),
+"Levels fused, mean ± SD",1.95 ± 0.78,1.97 ± 0.77,1.86 ± 0.78,0.267
+"Preoperative VAS, mean ± SD",4.43 ± 1.79,4.59 ± 1.86,3.87 ± 1.40,0.002
+"One-year VAS, mean ± SD",0.94 ± 1.65,0.36 ± 0.93,2.92 ± 2.01,
+"Preoperative MRI available, n (%)",250 (90.3),194 (90.7),56 (88.9),0.862
+"Preoperative MRI measures (n = 250), median (IQR)",,,,
+   Deep flexor to deep extensor CSA ratio,0.182 (0.166-0.199),0.180 (0.164-0.198),0.187 (0.171-0.201),0.044
+   MFSS CSA,706.5 (623.2-814.4),716.9 (632.4-822.0),693.0 (602.5-774.9),0.124
+   Longus colli and capitis CSA,130.9 (114.7-145.7),130.6 (115.3-145.3),133.5 (113.9-146.9),0.735
+   MFSS fatty infiltration,0.223 (0.192-0.263),0.220 (0.193-0.262),0.235 (0.190-0.264),0.747
+   MFSS CSA asymmetry,0.080 (0.038-0.133),0.078 (0.038-0.128),0.085 (0.043-0.146),0.617
+   Extensor group CSA asymmetry,0.041 (0.018-0.079),0.039 (0.018-0.079),0.046 (0.018-0.079),0.614
