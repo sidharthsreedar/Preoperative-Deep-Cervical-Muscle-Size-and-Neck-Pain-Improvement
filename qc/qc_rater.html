@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MuscleMap segmentation QC</title>
+<style>
+  :root { --bg:#111; --panel:#1c1c1c; --line:#333; --text:#e8e8e8; --muted:#9a9a9a;
+          --good:#2e8b57; --minor:#c9a227; --major:#c0392b; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:14px/1.4 system-ui, sans-serif; display:flex; height:100vh; }
+  #view { flex:1; overflow:auto; padding:12px; }
+  #view img { max-width:100%; display:block; margin:0 auto; background:#fff; }
+  #side { width:340px; background:var(--panel); border-left:1px solid var(--line); padding:14px; overflow:auto; }
+  h1 { font-size:16px; margin:0 0 8px; }
+  h2 { font-size:13px; margin:14px 0 6px; color:var(--muted); text-transform:uppercase; letter-spacing:.04em; }
+  .row { display:flex; gap:6px; }
+  button { background:#2a2a2a; color:var(--text); border:1px solid #444; border-radius:6px; padding:7px 10px; cursor:pointer; font:inherit; }
+  button:hover { border-color:#777; }
+  .r { flex:1; }
+  .r.sel[data-v="good"]  { background:var(--good);  border-color:var(--good); }
+  .r.sel[data-v="minor"] { background:var(--minor); border-color:var(--minor); color:#111; }
+  .r.sel[data-v="major"] { background:var(--major); border-color:var(--major); }
+  textarea, input[type=text] { width:100%; background:#111; color:var(--text); border:1px solid #444; border-radius:6px; padding:6px; font:inherit; }
+  textarea { height:60px; resize:vertical; }
+  .muted { color:var(--muted); font-size:12px; }
+  #id { font-size:22px; font-weight:600; }
+  .rubric p { margin:4px 0; font-size:12px; }
+  kbd { background:#333; border-radius:3px; padding:0 4px; font-size:11px; }
+  #empty { margin:auto; text-align:center; max-width:460px; color:var(--muted); }
+</style>
+</head>
+<body>
+<div id="view"><div id="empty">
+  <h1 style="color:var(--text)">MuscleMap segmentation QC</h1>
+  <p>Choose the folder of QC images made by <code>make_qc_overlays.py</code> (files named <code>&lt;ID&gt;_qc.jpg</code>).</p>
+  <p>Ratings save in this browser as you go. Export a CSV when you finish, or before you close the page.</p>
+</div></div>
+<div id="side">
+  <h1>Segmentation QC</h1>
+  <label class="muted">Rater initials</label>
+  <input type="text" id="rater" placeholder="e.g. SS">
+  <h2>Images</h2>
+  <input type="file" id="folder" webkitdirectory multiple>
+  <p class="muted" id="progress">No images loaded.</p>
+
+  <div id="panel" style="display:none">
+    <div class="row" style="align-items:center;justify-content:space-between;margin-top:8px">
+      <span id="id"></span>
+      <span class="row"><button id="prev">&larr;</button><button id="next">&rarr;</button><button id="nextUnrated">Next unrated</button></span>
+    </div>
+
+    <h2>Extensors: MFSS (orange)</h2>
+    <div class="row" data-f="mfss">
+      <button class="r" data-v="good">Good <kbd>1</kbd></button>
+      <button class="r" data-v="minor">Minor <kbd>2</kbd></button>
+      <button class="r" data-v="major">Major <kbd>3</kbd></button>
+    </div>
+    <h2>Flexors: longus colli/capitis (cyan)</h2>
+    <div class="row" data-f="lc">
+      <button class="r" data-v="good">Good <kbd>Q</kbd></button>
+      <button class="r" data-v="minor">Minor <kbd>W</kbd></button>
+      <button class="r" data-v="major">Major <kbd>E</kbd></button>
+    </div>
+    <h2>Other</h2>
+    <label><input type="checkbox" id="poor"> Image quality too poor to judge</label><br>
+    <label><input type="checkbox" id="swap"> Left/right labels look swapped</label>
+    <h2>Note</h2>
+    <textarea id="note" placeholder="Which slice, which side, what's wrong"></textarea>
+
+    <h2>Export</h2>
+    <button id="export" style="width:100%">Download ratings CSV</button>
+  </div>
+
+  <div class="rubric">
+    <h2>Rubric (rate each muscle group across all slices)</h2>
+    <p><b>Good:</b> the outline follows the muscle border on every slice. Any error is a few pixels at most.</p>
+    <p><b>Minor:</b> small leaks into fat or neighbouring muscle, or small missed edges, on one or two slices. Unlikely to change CSA by more than about 10%.</p>
+    <p><b>Major:</b> outline on the wrong structure, a large leak or miss, muscle visible but not labelled on a slice, or left/right swapped. Likely to change CSA meaningfully.</p>
+    <p class="muted">Compare each outlined slice with the plain slice above it. Rate blind to the patient's outcome.</p>
+    <p class="muted">Keys: <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> MFSS, <kbd>Q</kbd><kbd>W</kbd><kbd>E</kbd> LC, <kbd>&rarr;</kbd>/<kbd>&larr;</kbd> next/previous, <kbd>N</kbd> next unrated.</p>
+  </div>
+</div>
+<script>
+(function () {
+  const KEY = "musclemap_qc_v1";
+  let files = [], i = 0, ratings = {};
+  const $ = (id) => document.getElementById(id);
+
+  function load() { try { ratings = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { ratings = {}; } }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(ratings)); } catch (e) {} }
+  function idOf(f) { const m = f.name.match(/^(\d+)_qc\.(jpe?g|png)$/i); return m ? m[1] : null; }
+  function cur() { return files[i]; }
+  function rec(id) { return ratings[id] || (ratings[id] = { mfss: "", lc: "", poor: false, swap: false, note: "", rater: "", time: "" }); }
+  function rated(id) { const r = ratings[id]; return r && ((r.mfss && r.lc) || r.poor); }
+
+  function show() {
+    if (!files.length) return;
+    const f = cur(), id = idOf(f), r = rec(id);
+    const url = URL.createObjectURL(f);
+    $("view").innerHTML = "";
+    const img = new Image(); img.src = url; img.onload = () => URL.revokeObjectURL(url);
+    $("view").appendChild(img);
+    $("id").textContent = "ID " + id;
+    document.querySelectorAll("[data-f]").forEach((g) => {
+      g.querySelectorAll(".r").forEach((b) => b.classList.toggle("sel", r[g.dataset.f] === b.dataset.v));
+    });
+    $("poor").checked = !!r.poor; $("swap").checked = !!r.swap; $("note").value = r.note || "";
+    const done = files.filter((x) => rated(idOf(x))).length;
+    $("progress").textContent = `${i + 1} of ${files.length} shown - ${done} rated`;
+  }
+
+  function set(field, val) {
+    const id = idOf(cur()), r = rec(id);
+    r[field] = val; r.rater = $("rater").value.trim(); r.time = new Date().toISOString();
+    save(); show();
+  }
+  function go(d) { if (!files.length) return; i = Math.max(0, Math.min(files.length - 1, i + d)); show(); }
+  function nextUnrated() {
+    for (let k = 1; k <= files.length; k++) { const j = (i + k) % files.length; if (!rated(idOf(files[j]))) { i = j; show(); return; } }
+    alertless("All images are rated.");
+  }
+  function alertless(msg) { $("progress").textContent = msg; }
+
+  $("folder").addEventListener("change", (e) => {
+    files = Array.from(e.target.files).filter(idOf).sort((a, b) => idOf(a) - idOf(b));
+    if (!files.length) { alertless("No <ID>_qc.jpg files in that folder."); return; }
+    $("panel").style.display = ""; i = 0;
+    const first = files.findIndex((f) => !rated(idOf(f))); if (first >= 0) i = first;
+    show();
+  });
+  document.querySelectorAll("[data-f]").forEach((g) => g.addEventListener("click", (e) => {
+    const b = e.target.closest(".r"); if (b) set(g.dataset.f, b.dataset.v);
+  }));
+  $("poor").addEventListener("change", (e) => set("poor", e.target.checked));
+  $("swap").addEventListener("change", (e) => set("swap", e.target.checked));
+  $("note").addEventListener("input", (e) => { const r = rec(idOf(cur())); r.note = e.target.value; save(); });
+  $("prev").onclick = () => go(-1); $("next").onclick = () => go(1); $("nextUnrated").onclick = nextUnrated;
+  try { $("rater").value = localStorage.getItem(KEY + "_rater") || ""; } catch (e) {}
+  $("rater").addEventListener("input", (e) => { try { localStorage.setItem(KEY + "_rater", e.target.value); } catch (x) {} });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.target.tagName === "TEXTAREA" || e.target.tagName === "INPUT" && e.target.type === "text") return;
+    const k = e.key.toLowerCase(), m = { "1": ["mfss", "good"], "2": ["mfss", "minor"], "3": ["mfss", "major"], q: ["lc", "good"], w: ["lc", "minor"], e: ["lc", "major"] };
+    if (m[k] && files.length) { set(m[k][0], m[k][1]); }
+    else if (k === "arrowright") go(1); else if (k === "arrowleft") go(-1); else if (k === "n") nextUnrated();
+  });
+
+  $("export").onclick = () => {
+    const esc = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
+    const ids = Object.keys(ratings).sort((a, b) => a - b);
+    const lines = [["ID", "MFSS", "LC", "poor_image", "lr_swapped", "note", "rater", "time"].join(",")];
+    ids.forEach((id) => { const r = ratings[id]; lines.push([id, r.mfss, r.lc, r.poor ? 1 : 0, r.swap ? 1 : 0, esc(r.note), esc(r.rater), r.time].join(",")); });
+    const blob = new Blob([lines.join("\n")], { type: "text/csv" });
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob);
+    a.download = `segmentation_qc_${($("rater").value || "rater").trim()}.csv`; a.click();
+  };
+  load();
+})();
+</script>
+</body>
+</html>
