@@ -1,0 +1,1184 @@
+ID,MSCC,mean_occupation_ratio,n_compressed_slices,min_canal_area_mm2,cord_volume_mm3,n_slices_analyzed,convention,notes
+1(1),1.5807453416149069,1.1669331281296014,12.0,30.59751981496811,2613.8364248282587,12.0,user-specified,
+1,3.3974358974358974,2.1606911503690616,10.0,17.187499344348907,4863.880809347212,10.0,user-specified,
+10(1),1.3206896551724139,0.8843369975813999,10.0,55.80679714679718,2374.425265411287,12.0,user-specified,
+10,2.2426470588235294,1.8643382602446992,10.0,63.02083092927933,14843.840423718724,10.0,user-specified,
+100,1.4625,1.1546381494508244,10.0,20.312499225139618,2486.147348084307,10.0,user-specified,
+100_bones,,,,,,,,no valid slices found
+100_merged,,,,,,,,no valid slices found
+100_soft,,,,,,,,no valid slices found
+101(1),1.1885245901639345,0.9885583540954131,12.0,51.700682044029236,1746.6439651290032,12.0,user-specified,
+101,0.9683544303797469,0.8486820167437499,9.0,19.97686117887497,2312.0089526315523,10.0,user-specified,
+101_bones,,,,,,,,no valid slices found
+101_merged,,,,,,,,no valid slices found
+101_soft,,,,,,,,no valid slices found
+102(1),1.2809749492213947,1.2364196559735547,12.0,316.2539823949337,17281.011858204656,12.0,user-specified,
+102,0.3466424682395644,0.3105454841720867,0.0,61.564030677080154,1321.5289940769044,8.0,user-specified,
+102_bones,,,,,,,,no valid slices found
+102_merged,,,,,,,,no valid slices found
+102_soft,,,,,,,,no valid slices found
+103(1),1.2011834319526626,0.96409440501108,12.0,39.25,2047.4999457597733,12.0,user-specified,
+103,1.2323232323232323,1.1003188056604711,10.0,30.297783315181732,4097.563115290575,10.0,user-specified,
+103_bones,,,,,,,,no valid slices found
+103_merged,,,,,,,,no valid slices found
+103_soft,,,,,,,,no valid slices found
+104(1),1.309899569583931,1.0961103819896099,12.0,118.8208657503128,7835.918206471702,12.0,user-specified,
+104,0.7554585152838428,0.6926331314173857,8.0,55.12305346131325,5905.526484664415,10.0,user-specified,
+104_bones,,,,,,,,no valid slices found
+104_merged,,,,,,,,no valid slices found
+104_soft,,,,,,,,no valid slices found
+105(1),1.2591463414634145,0.9479103837243562,12.0,43.490814328193665,2148.350006120991,12.0,user-specified,
+105,1.8457943925233644,1.2951425226489557,10.0,25.34722125530243,4926.90796339685,10.0,user-specified,
+105_bones,,,,,,,,no valid slices found
+105_merged,,,,,,,,no valid slices found
+105_soft,,,,,,,,no valid slices found
+106(1),4.023076923076923,3.276714737694791,12.0,57.14109480381012,10862.117259687608,12.0,user-specified,
+106,5.5132275132275135,4.193627998331014,10.0,28.83541913330555,17831.179951788577,10.0,user-specified,
+106_bones,,,,,,,,no valid slices found
+106_merged,,,,,,,,no valid slices found
+106_soft,,,,,,,,no valid slices found
+107(1),1.1257668711656441,0.9528385181990644,12.0,39.064758002758026,2083.575634077142,12.0,user-specified,
+107,1.155844155844156,0.9163504898454822,10.0,22.048610270023346,2429.8332095490578,10.0,user-specified,
+107_bones,,,,,,,,no valid slices found
+107_merged,,,,,,,,no valid slices found
+107_soft,,,,,,,,no valid slices found
+108,1.288888888888889,0.8750781576705517,10.0,6.560439273715019,864.5738967644813,10.0,user-specified,
+108_bones,,,,,,,,no valid slices found
+108_merged,,,,,,,,no valid slices found
+108_soft,,,,,,,,no valid slices found
+109(1),1.6755973931933381,1.4894464829619987,12.0,297.35346642136574,19670.922950372926,12.0,user-specified,
+109,0.4365904365904366,0.3498813222769646,0.0,51.303358897566795,2407.8767837001083,10.0,user-specified,
+109_bones,,,,,,,,no valid slices found
+109_merged,,,,,,,,no valid slices found
+109_soft,,,,,,,,no valid slices found
+10_bones,,,,,,,,no valid slices found
+10_merged,,,,,,,,no valid slices found
+10_soft,,,,,,,,no valid slices found
+11(1),0.0,0.0,0.0,64.19753134250641,0.0,12.0,user-specified,
+11,0.7911547911547911,0.6774294509148653,5.0,54.2229089140892,5390.35212982116,10.0,user-specified,
+110(1),2.032,1.5572873171112132,12.0,29.802322387695312,3237.6050481275342,12.0,user-specified,
+110,1.3333333333333333,1.1076490916477457,10.0,15.94390869140625,2102.0850380009506,10.0,user-specified,
+110_bones,,,,,,,,no valid slices found
+110_merged,,,,,,,,no valid slices found
+110_soft,,,,,,,,no valid slices found
+111(1),1.0602094240837696,0.9179633506903316,12.0,81.40589848160744,4293.06113635115,12.0,user-specified,
+111,0.907051282051282,0.7842274592123648,9.0,36.88531458377838,4623.809368065183,10.0,user-specified,
+111_bones,,,,,,,,no valid slices found
+111_merged,,,,,,,,no valid slices found
+111_soft,,,,,,,,no valid slices found
+112(1),1.813953488372093,1.3869567263483644,12.0,70.09506225585938,4520.845347883551,12.0,user-specified,
+112,1.5714285714285714,1.0607282025773341,10.0,15.5731201171875,2624.3913808997604,10.0,user-specified,
+112_bones,,,,,,,,no valid slices found
+112_merged,,,,,,,,no valid slices found
+112_soft,,,,,,,,no valid slices found
+113(1),1.2857142857142858,1.1540732554463056,12.0,24.0,1700.1000675559044,12.0,user-specified,
+113,1.3661971830985915,1.1535331231081725,10.0,28.133655935525894,3633.4769019560044,10.0,user-specified,
+113_bones,,,,,,,,no valid slices found
+113_merged,,,,,,,,no valid slices found
+113_soft,,,,,,,,no valid slices found
+114(1),1.16798418972332,0.8700030697230096,11.0,97.37323915958405,4442.124827909055,12.0,user-specified,
+114,1.0377952755905513,0.9285640462545969,10.0,88.7152743935585,9072.395988826927,10.0,user-specified,
+114_bones,,,,,,,,no valid slices found
+114_merged,,,,,,,,no valid slices found
+114_soft,,,,,,,,no valid slices found
+115(1),1.0875,0.9198255469847821,12.0,70.52154436707497,4181.224403953335,12.0,user-specified,
+115,1.0458715596330275,0.898874289617521,10.0,22.336107164621353,2764.2887615709833,10.0,user-specified,
+115_bones,,,,,,,,no valid slices found
+115_merged,,,,,,,,no valid slices found
+115_soft,,,,,,,,no valid slices found
+116(1),1.8598484848484849,1.6330133092612658,12.0,62.9425048828125,5043.268130862089,12.0,user-specified,
+116,2.0926640926640925,1.722973575266464,10.0,28.05633544921875,5236.858188579208,10.0,user-specified,
+116_bones,,,,,,,,no valid slices found
+116_merged,,,,,,,,no valid slices found
+116_soft,,,,,,,,no valid slices found
+117(1),1.2442748091603053,1.120635571870537,12.0,61.920002460479736,3621.024235450746,12.0,user-specified,
+117,1.598984771573604,1.406198456723314,10.0,60.87467512488365,13170.475859013595,10.0,user-specified,
+117_bones,,,,,,,,no valid slices found
+117_merged,,,,,,,,no valid slices found
+117_soft,,,,,,,,no valid slices found
+118,1.1956521739130435,0.9635959906403609,10.0,5.95016585290432,736.0760349622441,10.0,user-specified,
+118_bones,,,,,,,,no valid slices found
+118_merged,,,,,,,,no valid slices found
+118_soft,,,,,,,,no valid slices found
+119(1),1.5157894736842106,1.2659762270606654,12.0,23.75,1960.1999480724335,12.0,user-specified,
+119,1.6046511627906976,1.3199039544564806,10.0,18.611495465040207,4363.936405990602,10.0,user-specified,
+119_bones,,,,,,,,no valid slices found
+119_merged,,,,,,,,no valid slices found
+119_soft,,,,,,,,no valid slices found
+11_bones,,,,,,,,no valid slices found
+11_merged,,,,,,,,no valid slices found
+11_soft,,,,,,,,no valid slices found
+12(1),,,,,,,,no valid slices found
+12,0.8909090909090909,0.7278543776922194,5.0,10.46407014131546,2219.6272063433426,8.0,user-specified,
+120(1),2.2435897435897436,1.8841449656008198,12.0,55.789947509765625,5789.1372211997805,12.0,user-specified,
+120,1.732394366197183,1.3802431111560036,10.0,14.46075439453125,2747.168331690773,10.0,user-specified,
+120_bones,,,,,,,,no valid slices found
+120_merged,,,,,,,,no valid slices found
+120_soft,,,,,,,,no valid slices found
+121(1),1.9517241379310344,1.5804108982529206,12.0,97.91666293144226,7264.582881960614,12.0,user-specified,
+121,2.2640845070422535,1.5149332988594948,10.0,110.9375,48943.07241216302,10.0,user-specified,
+121_bones,,,,,,,,no valid slices found
+121_merged,,,,,,,,no valid slices found
+121_soft,,,,,,,,no valid slices found
+122(1),1.5538461538461539,1.2170713228556214,12.0,93.42403948307037,6494.69374421178,12.0,user-specified,
+122,0.9058441558441559,0.7878085215199643,10.0,63.1148716211319,3803.979814780099,10.0,user-specified,
+122_bones,,,,,,,,no valid slices found
+122_merged,,,,,,,,no valid slices found
+122_soft,,,,,,,,no valid slices found
+123(1),1.6288209606986899,1.2403798969540591,12.0,114.73923295736313,8508.571253886297,12.0,user-specified,
+123,0.9377777777777778,0.804604436060008,9.0,83.19687622785568,8161.144224971082,10.0,user-specified,
+123_bones,,,,,,,,no valid slices found
+123_merged,,,,,,,,no valid slices found
+123_soft,,,,,,,,no valid slices found
+124(1),1.679245283018868,1.4718281388926073,12.0,34.25,2863.799924135208,12.0,user-specified,
+124,1.904109589041096,1.5649027314235255,10.0,27.26800498366356,4804.591727219387,10.0,user-specified,
+124_bones,,,,,,,,no valid slices found
+124_merged,,,,,,,,no valid slices found
+124_soft,,,,,,,,no valid slices found
+126(1),1.4460431654676258,1.0967631440556052,12.0,30.75,2298.449895620346,12.0,user-specified,
+126,1.8394160583941606,1.4558065214123648,10.0,43.28254759311676,8921.294052087715,10.0,user-specified,
+126_bones,,,,,,,,no valid slices found
+126_merged,,,,,,,,no valid slices found
+126_soft,,,,,,,,no valid slices found
+127(1),1.630188679245283,1.1012185211182508,12.0,114.05896082520485,6168.979539467364,12.0,user-specified,
+127,0.8841059602649006,0.7417395316769264,8.0,60.86076906323433,4893.823702155126,10.0,user-specified,
+127_bones,,,,,,,,no valid slices found
+127_merged,,,,,,,,no valid slices found
+127_soft,,,,,,,,no valid slices found
+128(1),1.5,1.159010679561968,12.0,23.5,1493.0999604463577,12.0,user-specified,
+128,1.6341463414634145,1.2104731927007042,10.0,16.44736808538437,2090.9568268593434,10.0,user-specified,
+128_bones,,,,,,,,no valid slices found
+128_merged,,,,,,,,no valid slices found
+128_soft,,,,,,,,no valid slices found
+129(1),1.2674418604651163,1.0916270419663283,12.0,29.5,1868.4000742435455,12.0,user-specified,
+129,1.6363636363636365,1.384234049867325,10.0,38.08864188194275,10783.291651323252,10.0,user-specified,
+129_bones,,,,,,,,no valid slices found
+129_merged,,,,,,,,no valid slices found
+129_soft,,,,,,,,no valid slices found
+12_bones,,,,,,,,no valid slices found
+12_merged,,,,,,,,no valid slices found
+12_soft,,,,,,,,no valid slices found
+13(1),1.2283105022831051,0.9324384423387917,11.0,48.476456850767136,2214.016746865746,12.0,user-specified,
+13,1.8503937007874016,1.6935400157569993,10.0,71.4375,14778.716831892729,10.0,user-specified,
+130(1),1.1051175656984786,0.9016452335778701,12.0,105.8956952393055,5750.203963578152,12.0,user-specified,
+130,0.9121621621621622,0.8103721473363793,9.0,43.647622257471085,6018.089175411474,10.0,user-specified,
+130_bones,,,,,,,,no valid slices found
+130_merged,,,,,,,,no valid slices found
+130_soft,,,,,,,,no valid slices found
+131(1),1.5087719298245614,1.2797566527736415,12.0,42.75,3083.399918317795,12.0,user-specified,
+131,1.9722222222222223,1.5272731788480804,10.0,31.163434267044067,7548.459604506666,10.0,user-specified,
+131_bones,,,,,,,,no valid slices found
+131_merged,,,,,,,,no valid slices found
+131_soft,,,,,,,,no valid slices found
+132,1.5818610129564192,1.4065006527947257,10.0,73.67904072999954,17368.471258582882,10.0,user-specified,
+132_bones,,,,,,,,no valid slices found
+132_merged,,,,,,,,no valid slices found
+132_soft,,,,,,,,no valid slices found
+133(1),1.8477508650519032,1.5639547533030724,12.0,48.160552978515625,3883.552495153708,12.0,user-specified,
+133,1.9584569732937684,1.6136391619647728,10.0,35.8428955078125,7234.15938209655,10.0,user-specified,
+133_bones,,,,,,,,no valid slices found
+133_merged,,,,,,,,no valid slices found
+133_soft,,,,,,,,no valid slices found
+135(1),1.0,0.7562039018775345,8.0,61.45124927163124,2686.530557089111,12.0,user-specified,
+135,0.984251968503937,0.7799395320907204,9.0,21.926270335912704,2877.4317015029096,10.0,user-specified,
+135_bones,,,,,,,,no valid slices found
+135_merged,,,,,,,,no valid slices found
+135_soft,,,,,,,,no valid slices found
+136(1),1.2434782608695651,1.0026846403641532,12.0,28.75,1910.6999493837357,12.0,user-specified,
+136,1.3333333333333333,0.9784373262219942,9.0,38.954292833805084,6625.060486937658,10.0,user-specified,
+136_bones,,,,,,,,no valid slices found
+136_merged,,,,,,,,no valid slices found
+136_soft,,,,,,,,no valid slices found
+137,1.5294117647058822,1.0314348481867666,10.0,5.187324076890945,842.4194741917598,10.0,user-specified,
+137_bones,,,,,,,,no valid slices found
+137_merged,,,,,,,,no valid slices found
+137_soft,,,,,,,,no valid slices found
+13_bones,,,,,,,,no valid slices found
+13_merged,,,,,,,,no valid slices found
+13_soft,,,,,,,,no valid slices found
+14(1),2.1538461538461537,1.5631392639199262,12.0,61.40351265668869,4931.7410620317605,12.0,user-specified,
+14,2.9047619047619047,1.5371285311592902,10.0,32.60252523422241,33768.678693711336,10.0,user-specified,
+140(1),1.1416309012875536,0.764259766190237,9.0,59.556789845228195,2743.296555468251,12.0,user-specified,
+140,1.094420600858369,0.8913465976444612,10.0,65.53125,6830.312593281269,10.0,user-specified,
+140_bones,,,,,,,,no valid slices found
+140_merged,,,,,,,,no valid slices found
+140_soft,,,,,,,,no valid slices found
+141(1),1.0158730158730158,0.7660486521191778,9.0,45.70637360215187,1914.182934738593,12.0,user-specified,
+141,1.779935275080906,1.4725664265924836,8.0,29.390625,4598.931038528681,8.0,user-specified,
+141_bones,,,,,,,,no valid slices found
+141_merged,,,,,,,,no valid slices found
+141_soft,,,,,,,,no valid slices found
+142,1.2352941176470589,0.8384048746244673,9.0,1.9779608249664307,316.94672237480324,10.0,user-specified,
+142_bones,,,,,,,,no valid slices found
+142_merged,,,,,,,,no valid slices found
+142_soft,,,,,,,,no valid slices found
+143(1),1.4901960784313726,1.2455130851490617,12.0,35.0,2654.999929666519,12.0,user-specified,
+143,1.5555555555555556,1.1731928629801653,10.0,35.058863550424576,5050.823413851663,10.0,user-specified,
+143_bones,,,,,,,,no valid slices found
+143_merged,,,,,,,,no valid slices found
+143_soft,,,,,,,,no valid slices found
+144(1),1.3862433862433863,1.2198525156330942,12.0,38.75,2465.100097954273,12.0,user-specified,
+144,1.7152317880794703,1.4782251810295477,10.0,22.506924748420715,8459.958182759168,10.0,user-specified,
+144_bones,,,,,,,,no valid slices found
+144_merged,,,,,,,,no valid slices found
+144_soft,,,,,,,,no valid slices found
+145(1),1.266990291262136,1.0622196892895854,12.0,49.32000195980072,2952.1801919603363,12.0,user-specified,
+145,1.3460207612456747,1.0638187513253068,10.0,54.2724609375,4828.028766671196,10.0,user-specified,
+145_bones,,,,,,,,no valid slices found
+145_merged,,,,,,,,no valid slices found
+145_soft,,,,,,,,no valid slices found
+146(1),2.8545454545454545,1.597518445792165,12.0,38.19444298744202,4638.333045138259,12.0,user-specified,
+146,0.8532246108228317,0.75101061405943,9.0,236.328125,23978.00219580531,10.0,user-specified,
+146_bones,,,,,,,,no valid slices found
+146_merged,,,,,,,,no valid slices found
+146_soft,,,,,,,,no valid slices found
+147(1),1.5936073059360731,1.3357153893469993,12.0,54.25,3683.6999024152756,12.0,user-specified,
+147,1.7735849056603774,1.5120964817046585,10.0,22.939750224351883,5140.578287156399,10.0,user-specified,
+147_bones,,,,,,,,no valid slices found
+147_merged,,,,,,,,no valid slices found
+147_soft,,,,,,,,no valid slices found
+148(1),1.088235294117647,1.0056337030752311,12.0,58.01717162132263,2910.7043258392823,12.0,user-specified,
+148,0.8388888888888889,0.6670794356709345,4.0,30.837116837501526,2107.6545319233237,8.0,user-specified,
+148_bones,,,,,,,,no valid slices found
+148_merged,,,,,,,,no valid slices found
+148_soft,,,,,,,,no valid slices found
+149,1.5,0.9763984639824317,9.0,3.5850539952516556,339.9349981146363,10.0,user-specified,
+149_bones,,,,,,,,no valid slices found
+149_merged,,,,,,,,no valid slices found
+149_soft,,,,,,,,no valid slices found
+14_bones,,,,,,,,no valid slices found
+14_merged,,,,,,,,no valid slices found
+14_soft,,,,,,,,no valid slices found
+15,1.0092879256965945,0.797214485588811,9.0,33.123779296875,2958.316481424845,10.0,user-specified,
+150(1),1.2559241706161137,1.0471269696364804,12.0,71.0678391456604,4879.015966820791,12.0,user-specified,
+150,1.2514619883040936,0.9660821536852513,10.0,57.421875,7051.144249737263,10.0,user-specified,
+150_bones,,,,,,,,no valid slices found
+150_merged,,,,,,,,no valid slices found
+150_soft,,,,,,,,no valid slices found
+151,1.2,0.9119589893987283,9.0,3.7086765468120575,355.98943050653423,10.0,user-specified,
+151_bones,,,,,,,,no valid slices found
+151_merged,,,,,,,,no valid slices found
+151_soft,,,,,,,,no valid slices found
+152,0.6145833333333334,0.5704395482011938,0.0,22.00481417775154,1235.4859335527485,10.0,user-specified,
+152_bones,,,,,,,,no valid slices found
+152_merged,,,,,,,,no valid slices found
+152_soft,,,,,,,,no valid slices found
+153,1.8571428571428572,1.0691700016568975,9.0,2.5960735827684402,367.7663569609274,10.0,user-specified,
+153_bones,,,,,,,,no valid slices found
+153_merged,,,,,,,,no valid slices found
+153_soft,,,,,,,,no valid slices found
+154(1),1.4672897196261683,1.2330741509904246,12.0,26.75,1906.5749724507332,12.0,user-specified,
+154,1.9920424403183024,1.7253905220258272,10.0,37.499998569488525,7293.426291974576,10.0,user-specified,
+154_bones,,,,,,,,no valid slices found
+154_merged,,,,,,,,no valid slices found
+154_soft,,,,,,,,no valid slices found
+156(1),2.0833333333333335,1.488667239465082,12.0,66.66666412353516,5131.041347857985,12.0,user-specified,
+156,1.417458432304038,1.0644646316173692,10.0,326.953125,60155.36064468324,10.0,user-specified,
+156_bones,,,,,,,,no valid slices found
+156_merged,,,,,,,,no valid slices found
+156_soft,,,,,,,,no valid slices found
+157,1.9411764705882353,1.0418895754042814,9.0,2.1015833765268326,245.80374116405198,10.0,user-specified,
+157_bones,,,,,,,,no valid slices found
+157_merged,,,,,,,,no valid slices found
+157_soft,,,,,,,,no valid slices found
+158(1),2.324960753532182,2.036763558935332,12.0,128.12791642546654,12123.343970678725,12.0,user-specified,
+158,2.0,1.5935350796782028,10.0,59.661865234375,15617.13569361018,10.0,user-specified,
+158_bones,,,,,,,,no valid slices found
+158_merged,,,,,,,,no valid slices found
+158_soft,,,,,,,,no valid slices found
+159(1),1.6589698046181172,1.5675477650355125,12.0,247.412109375,22794.099173205905,12.0,user-specified,
+159,1.7327327327327327,1.5210635175481275,10.0,41.351318359375,6927.492922113743,10.0,user-specified,
+159_bones,,,,,,,,no valid slices found
+159_merged,,,,,,,,no valid slices found
+159_soft,,,,,,,,no valid slices found
+15_bones,,,,,,,,no valid slices found
+15_merged,,,,,,,,no valid slices found
+15_soft,,,,,,,,no valid slices found
+16(1),1.1944444444444444,0.9459448903726186,12.0,29.7052164375782,1653.061190551641,12.0,user-specified,
+16,1.3018867924528301,1.0116199168038016,10.0,10.08355849981308,1334.123996239533,10.0,user-specified,
+160,1.1282051282051282,0.6788577937379472,5.0,0.7417353093624115,178.03950263348565,9.0,user-specified,
+160_bones,,,,,,,,no valid slices found
+160_merged,,,,,,,,no valid slices found
+160_soft,,,,,,,,no valid slices found
+161,1.1388888888888888,0.8811758690482094,8.0,3.21418634057045,422.0877098876772,10.0,user-specified,
+161_bones,,,,,,,,no valid slices found
+161_merged,,,,,,,,no valid slices found
+161_soft,,,,,,,,no valid slices found
+163(1),1.9078651685393258,1.5842433623134735,12.0,79.15496826171875,6282.448677836783,12.0,user-specified,
+163,1.3478260869565217,1.0190425990147476,8.0,21.87652587890625,3185.9570572385564,8.0,user-specified,
+163_bones,,,,,,,,no valid slices found
+163_merged,,,,,,,,no valid slices found
+163_soft,,,,,,,,no valid slices found
+164(1),0.9196787148594378,0.8593582251449988,12.0,381.6650390625,18846.930043876637,12.0,user-specified,
+164,2.2555555555555555,1.788151875113925,10.0,56.45751953125,18511.24542648904,10.0,user-specified,
+164_bones,,,,,,,,no valid slices found
+164_merged,,,,,,,,no valid slices found
+164_soft,,,,,,,,no valid slices found
+166,1.59375,0.9932613315026094,9.0,3.21418634057045,316.8342208001069,10.0,user-specified,
+166_bones,,,,,,,,no valid slices found
+166_merged,,,,,,,,no valid slices found
+166_soft,,,,,,,,no valid slices found
+167,0.8166666666666667,0.6708669813974522,5.0,4.326789304614067,448.73444718406586,10.0,user-specified,
+167_bones,,,,,,,,no valid slices found
+167_merged,,,,,,,,no valid slices found
+167_soft,,,,,,,,no valid slices found
+168,1.34375,0.9346370050724155,9.0,3.9559216499328613,447.1827921749496,10.0,user-specified,
+168_bones,,,,,,,,no valid slices found
+168_merged,,,,,,,,no valid slices found
+168_soft,,,,,,,,no valid slices found
+169,1.5172413793103448,0.9850260885547124,8.0,2.843318685889244,479.1951157440791,10.0,user-specified,
+169_bones,,,,,,,,no valid slices found
+169_merged,,,,,,,,no valid slices found
+169_soft,,,,,,,,no valid slices found
+16_bones,,,,,,,,no valid slices found
+16_merged,,,,,,,,no valid slices found
+16_soft,,,,,,,,no valid slices found
+17(1),2.0677966101694913,1.6787070372884714,12.0,55.73549610376358,4959.797743168477,12.0,user-specified,
+17,2.8230769230769233,1.4168706498793606,10.0,119.02509212493896,56517.5073812266,10.0,user-specified,
+170(1),2.0579710144927534,1.7220696302453276,12.0,32.63888764381409,3678.124771465862,12.0,user-specified,
+170,1.74609375,1.0912038629786853,10.0,353.90625,68057.14750215411,10.0,user-specified,
+170_bones,,,,,,,,no valid slices found
+170_merged,,,,,,,,no valid slices found
+170_soft,,,,,,,,no valid slices found
+171,1.146341463414634,0.8070618891775666,8.0,5.068524613976479,408.7902608938815,10.0,user-specified,
+171_bones,,,,,,,,no valid slices found
+171_merged,,,,,,,,no valid slices found
+171_soft,,,,,,,,no valid slices found
+172,1.088235294117647,0.7741594959898783,6.0,3.9559216499328613,544.8517966729386,10.0,user-specified,
+172_bones,,,,,,,,no valid slices found
+172_merged,,,,,,,,no valid slices found
+172_soft,,,,,,,,no valid slices found
+173(1),1.2364532019704433,1.0885096116102708,12.0,65.3419942855835,4199.240299042271,12.0,user-specified,
+173,1.3109243697478992,1.1082856315521619,10.0,46.484375,5439.020715281367,10.0,user-specified,
+173_bones,,,,,,,,no valid slices found
+173_merged,,,,,,,,no valid slices found
+173_soft,,,,,,,,no valid slices found
+174,1.1428571428571428,0.8028857709985266,6.0,5.1921471655368805,405.767980323251,8.0,user-specified,
+174_bones,,,,,,,,no valid slices found
+174_merged,,,,,,,,no valid slices found
+174_soft,,,,,,,,no valid slices found
+175,1.2272727272727273,0.9191338044129074,10.0,3.9559216499328613,438.2166243919998,10.0,user-specified,
+175_bones,,,,,,,,no valid slices found
+175_merged,,,,,,,,no valid slices found
+175_soft,,,,,,,,no valid slices found
+176,1.25,0.9673727286621293,10.0,4.450411856174469,577.4550026522162,10.0,user-specified,
+176_bones,,,,,,,,no valid slices found
+176_merged,,,,,,,,no valid slices found
+176_soft,,,,,,,,no valid slices found
+177,1.5625,1.0193007491920212,10.0,3.8322990983724594,518.1650523114376,10.0,user-specified,
+177_bones,,,,,,,,no valid slices found
+177_merged,,,,,,,,no valid slices found
+177_soft,,,,,,,,no valid slices found
+178,1.8395285584768812,1.3424827310068086,10.0,107.55161985754967,15955.877916347108,10.0,user-specified,
+178_bones,,,,,,,,no valid slices found
+178_merged,,,,,,,,no valid slices found
+178_soft,,,,,,,,no valid slices found
+179,0.8245614035087719,0.6016306586806974,3.0,5.933882474899292,411.3140272344407,10.0,user-specified,
+179_bones,,,,,,,,no valid slices found
+179_merged,,,,,,,,no valid slices found
+179_soft,,,,,,,,no valid slices found
+17_bones,,,,,,,,no valid slices found
+17_merged,,,,,,,,no valid slices found
+17_soft,,,,,,,,no valid slices found
+18,1.3333333333333333,0.8883870583806646,9.0,3.7086765468120575,486.7896732204922,10.0,user-specified,
+180(1),0.28125,0.26518809501616064,0.0,138.45726817846298,1789.9465524624136,12.0,user-specified,
+180,1.34,0.7678789995780619,5.0,7.628417760133743,859.8305091359231,8.0,user-specified,
+180_bones,,,,,,,,no valid slices found
+180_merged,,,,,,,,no valid slices found
+180_soft,,,,,,,,no valid slices found
+183,1.3333333333333333,0.8561108677705317,7.0,4.079544201493263,405.2659994893522,10.0,user-specified,
+183_bones,,,,,,,,no valid slices found
+183_merged,,,,,,,,no valid slices found
+183_soft,,,,,,,,no valid slices found
+184,1.1153846153846154,0.9319342147360723,10.0,3.21418634057045,438.9275663135725,10.0,user-specified,
+184_bones,,,,,,,,no valid slices found
+184_merged,,,,,,,,no valid slices found
+184_soft,,,,,,,,no valid slices found
+185(1),0.3194444444444444,0.27263970901701434,0.0,119.55675220489502,1488.4168917681336,12.0,user-specified,
+185,0.9354838709677419,0.7320175103066934,6.0,9.459238022565842,898.8817893374105,10.0,user-specified,
+185_bones,,,,,,,,no valid slices found
+185_merged,,,,,,,,no valid slices found
+185_soft,,,,,,,,no valid slices found
+187(1),1.68,1.3457621668892639,12.0,42.67692565917969,2972.459750139933,12.0,user-specified,
+187,2.405,1.8038962627499082,10.0,24.10125732421875,4013.873376022093,10.0,user-specified,
+187_bones,,,,,,,,no valid slices found
+187_merged,,,,,,,,no valid slices found
+187_soft,,,,,,,,no valid slices found
+188,1.521505376344086,1.3805945247601987,10.0,36.140625,10366.057707175612,10.0,user-specified,
+188_bones,,,,,,,,no valid slices found
+188_merged,,,,,,,,no valid slices found
+188_soft,,,,,,,,no valid slices found
+189,1.5633074935400517,1.074507181613157,10.0,47.83172607421875,7356.210160472256,10.0,user-specified,
+189_bones,,,,,,,,no valid slices found
+189_merged,,,,,,,,no valid slices found
+189_soft,,,,,,,,no valid slices found
+18_bones,,,,,,,,no valid slices found
+18_merged,,,,,,,,no valid slices found
+18_soft,,,,,,,,no valid slices found
+19,1.1111111111111112,0.853525755874192,8.0,3.3378088921308517,294.4418625580379,10.0,user-specified,
+190,1.302325581395349,0.8725740686238208,10.0,4.821279510855675,621.9438977177942,10.0,user-specified,
+190_bones,,,,,,,,no valid slices found
+190_merged,,,,,,,,no valid slices found
+190_soft,,,,,,,,no valid slices found
+191(1),1.9839181286549707,1.7108350257157976,12.0,148.3470730483532,12952.68574602132,12.0,user-specified,
+191,0.7702523240371846,0.45117382511545195,1.0,90.4917077422142,9145.067362678421,10.0,user-specified,
+191_bones,,,,,,,,no valid slices found
+191_merged,,,,,,,,no valid slices found
+191_soft,,,,,,,,no valid slices found
+192(1),0.9518987341772152,0.8225201539751672,12.0,107.52001386880875,6335.37502036882,12.0,user-specified,
+192,1.3734939759036144,0.8974067989655017,7.0,15.966451302170753,1951.470166125483,10.0,user-specified,
+192_bones,,,,,,,,no valid slices found
+192_merged,,,,,,,,no valid slices found
+192_soft,,,,,,,,no valid slices found
+193(1),2.2801932367149758,1.8472619323342954,12.0,78.67813110351562,6851.291557495642,12.0,user-specified,
+193,1.2125,0.9282938797642466,10.0,19.775390625,2400.6547015946126,10.0,user-specified,
+193_bones,,,,,,,,no valid slices found
+193_merged,,,,,,,,no valid slices found
+193_soft,,,,,,,,no valid slices found
+194(1),2.1322033898305084,1.5024807316629596,12.0,36.716461181640625,3358.769368276171,12.0,user-specified,
+194,1.1369294605809128,0.8897662514040438,10.0,20.5169677734375,2921.713398428983,10.0,user-specified,
+194_bones,,,,,,,,no valid slices found
+194_merged,,,,,,,,no valid slices found
+194_soft,,,,,,,,no valid slices found
+195,1.4411764705882353,0.851716190234195,8.0,4.203166753053665,480.93207737463,10.0,user-specified,
+195_bones,,,,,,,,no valid slices found
+195_merged,,,,,,,,no valid slices found
+195_soft,,,,,,,,no valid slices found
+196,1.2894736842105263,0.9666051780484922,9.0,2.966941237449646,387.9422394060663,10.0,user-specified,
+196_bones,,,,,,,,no valid slices found
+196_merged,,,,,,,,no valid slices found
+196_soft,,,,,,,,no valid slices found
+198(1),1.1850220264317182,0.8511716718251259,12.0,120.69227731227875,5414.564410107024,13.0,user-specified,
+198,1.316831683168317,1.0633549167064096,9.0,33.5693359375,4197.345245047472,10.0,user-specified,
+198_bones,,,,,,,,no valid slices found
+198_merged,,,,,,,,no valid slices found
+198_soft,,,,,,,,no valid slices found
+199(1),1.450632911392405,1.2145712782364775,12.0,52.14814853668213,3740.444648813321,12.0,user-specified,
+199,0.9333333333333333,0.8035547023620951,8.0,12.556884169578552,1521.7229658443543,10.0,user-specified,
+199_bones,,,,,,,,no valid slices found
+199_merged,,,,,,,,no valid slices found
+199_soft,,,,,,,,no valid slices found
+19_bones,,,,,,,,no valid slices found
+19_merged,,,,,,,,no valid slices found
+19_soft,,,,,,,,no valid slices found
+1_bones,,,,,,,,no valid slices found
+1_cord,22.456349206349206,3.2559823465040765,3.0,43.749998331069946,17812.032295785764,9.0,user-specified,
+1_merged,,,,,,,,no valid slices found
+1_seg,,,,,,,,no valid slices found
+1_soft,,,,,,,,no valid slices found
+1_total,22.456349206349206,3.2559823465040765,3.0,43.749998331069946,17812.032295785764,9.0,user-specified,
+2(1),1.3592814371257484,1.122909015618323,11.0,79.75260615348816,3938.9812775323576,11.0,user-specified,
+2,1.6630434782608696,1.2458504826661227,10.0,43.9453125,7586.990115232766,10.0,user-specified,
+20,1.0638297872340425,0.6273303253661066,5.0,6.407870918512344,738.80608441621,10.0,user-specified,
+200(1),,,,,,,,no valid slices found
+200,1.2105263157894737,0.9664998693801797,10.0,7.229721188545227,758.3360589476213,10.0,user-specified,
+200_bones,,,,,,,,no valid slices found
+200_merged,,,,,,,,no valid slices found
+200_soft,,,,,,,,no valid slices found
+201(1),,,,,,,,no valid slices found
+201,0.7920353982300885,0.6285524132947767,2.0,33.86553609371185,3657.621173520105,10.0,user-specified,
+201_bones,,,,,,,,no valid slices found
+201_merged,,,,,,,,no valid slices found
+201_soft,,,,,,,,no valid slices found
+202(1),,,,,,,,no valid slices found
+202,1.289617486338798,0.9922726561585637,10.0,16.552256405353546,2688.2942855438264,10.0,user-specified,
+202_bones,,,,,,,,no valid slices found
+202_merged,,,,,,,,no valid slices found
+202_soft,,,,,,,,no valid slices found
+203,1.15,0.8543509829396958,9.0,6.102734208106995,848.305967621351,10.0,user-specified,
+203_bones,,,,,,,,no valid slices found
+203_merged,,,,,,,,no valid slices found
+203_soft,,,,,,,,no valid slices found
+204(1),,,,,,,,no valid slices found
+204,1.062111801242236,0.9203163181220377,10.0,22.450186848640442,2417.471509933647,10.0,user-specified,
+204_bones,,,,,,,,no valid slices found
+204_merged,,,,,,,,no valid slices found
+204_soft,,,,,,,,no valid slices found
+205(1),1.1628664495114007,1.0121180236767364,12.0,97.67617702484131,6380.433219129489,12.0,user-specified,
+205,1.169811320754717,0.9802292276336235,10.0,41.40625,7637.9081930965185,10.0,user-specified,
+205_bones,,,,,,,,no valid slices found
+205_merged,,,,,,,,no valid slices found
+205_soft,,,,,,,,no valid slices found
+206(1),1.2362637362637363,0.9910877201651508,11.0,96.7664954662323,4182.8647508405975,11.0,user-specified,
+206,1.5128205128205128,1.1731663468876967,10.0,23.8037109375,4657.179317437112,10.0,user-specified,
+206_bones,,,,,,,,no valid slices found
+206_merged,,,,,,,,no valid slices found
+206_soft,,,,,,,,no valid slices found
+207(1),2.5277246653919696,2.2264862080542502,12.0,114.94150993227959,15693.142812124119,12.0,user-specified,
+207,1.446808510638298,0.8137978321141279,5.0,19.477146416902542,2536.8372005347337,10.0,user-specified,
+207_bones,,,,,,,,no valid slices found
+207_merged,,,,,,,,no valid slices found
+207_soft,,,,,,,,no valid slices found
+208(1),1.3769633507853403,1.1899622971606676,12.0,38.5,2561.4001017808914,12.0,user-specified,
+208,1.4615384615384615,1.1721029686852895,10.0,29.864957839250565,5054.62551646775,10.0,user-specified,
+208_bones,,,,,,,,no valid slices found
+208_merged,,,,,,,,no valid slices found
+208_soft,,,,,,,,no valid slices found
+209(1),1.4642857142857142,1.1574407386427727,12.0,30.75,2088.899944663048,12.0,user-specified,
+209,1.3333333333333333,0.9818652646052769,10.0,40.685594737529755,4764.454158324986,10.0,user-specified,
+209_bones,,,,,,,,no valid slices found
+209_merged,,,,,,,,no valid slices found
+209_soft,,,,,,,,no valid slices found
+20_bones,,,,,,,,no valid slices found
+20_merged,,,,,,,,no valid slices found
+20_soft,,,,,,,,no valid slices found
+21(1),,,,,,,,no valid slices found
+21,0.7365384615384616,0.6044297841567462,2.0,41.85628056526184,5646.349400792833,10.0,user-specified,
+210(1),1.16796875,1.0362780704164465,12.0,68.37332391738892,5125.311249953563,12.0,user-specified,
+210,1.446969696969697,1.1575175617308777,10.0,33.59375,8114.61100615561,10.0,user-specified,
+210_bones,,,,,,,,no valid slices found
+210_merged,,,,,,,,no valid slices found
+210_soft,,,,,,,,no valid slices found
+211(1),1.5576923076923077,1.1139682869633158,12.0,39.8125,2546.7749632000923,12.0,user-specified,
+211,1.7303370786516854,1.3222672386593817,10.0,34.1796875,6014.535049907863,10.0,user-specified,
+211_bones,,,,,,,,no valid slices found
+211_merged,,,,,,,,no valid slices found
+211_soft,,,,,,,,no valid slices found
+212(1),2.6877637130801686,2.1597654273622733,12.0,56.50520324707031,6432.723906073079,12.0,user-specified,
+212,1.8666666666666667,1.7066167543113244,8.0,37.44964599609375,5494.156860164367,8.0,user-specified,
+212_bones,,,,,,,,no valid slices found
+212_merged,,,,,,,,no valid slices found
+212_soft,,,,,,,,no valid slices found
+214,1.2790697674418605,0.8687689056201993,8.0,6.560439273715019,718.773159287109,10.0,user-specified,
+214_bones,,,,,,,,no valid slices found
+214_merged,,,,,,,,no valid slices found
+214_soft,,,,,,,,no valid slices found
+216(1),1.3463687150837989,1.1670399517064878,12.0,31.25,2150.625,12.0,user-specified,
+216,1.425,1.0658577039735653,10.0,32.46191069483757,3905.845053522338,10.0,user-specified,
+216_bones,,,,,,,,no valid slices found
+216_merged,,,,,,,,no valid slices found
+216_soft,,,,,,,,no valid slices found
+217(1),1.9387755102040816,1.5246006808602246,12.0,39.67611587047577,3316.9231921629535,12.0,user-specified,
+217,4.4489164086687305,1.6211911123967644,9.0,77.62506008148193,51457.16950744815,9.0,user-specified,
+217_bones,,,,,,,,no valid slices found
+217_merged,,,,,,,,no valid slices found
+217_soft,,,,,,,,no valid slices found
+218(1),1.371559633027523,1.0595996146815245,12.0,29.0,2177.1000865101814,12.0,user-specified,
+218,1.7339449541284404,1.1622476134424327,10.0,32.0290852189064,5004.482565557225,10.0,user-specified,
+218_bones,,,,,,,,no valid slices found
+218_merged,,,,,,,,no valid slices found
+218_soft,,,,,,,,no valid slices found
+219(1),1.0459770114942528,0.8005906568342316,10.0,44.444445967674255,1200.0680094839763,12.0,user-specified,
+219,1.0,0.8101600517216763,9.0,28.538373112678528,4060.723019012609,10.0,user-specified,
+219_bones,,,,,,,,no valid slices found
+219_merged,,,,,,,,no valid slices found
+219_soft,,,,,,,,no valid slices found
+21_bones,,,,,,,,no valid slices found
+21_merged,,,,,,,,no valid slices found
+21_soft,,,,,,,,no valid slices found
+22(1),2.3125,1.6536422792505014,12.0,32.11876046657562,3666.073001864317,12.0,user-specified,
+22,1.6753246753246753,0.9994117722328737,9.0,39.84753084182739,36227.721955543966,10.0,user-specified,
+220(1),1.351063829787234,1.1621982503086632,12.0,48.178140699863434,3394.8584175427222,12.0,user-specified,
+220,2.3902439024390243,1.842255102034858,10.0,53.30254125595093,22168.533085017498,10.0,user-specified,
+220_bones,,,,,,,,no valid slices found
+220_merged,,,,,,,,no valid slices found
+220_soft,,,,,,,,no valid slices found
+221(1),1.2252747252747254,0.9763219624093215,12.0,33.5,1838.7000730633736,12.0,user-specified,
+221,0.9390243902439024,0.7711329798116515,9.0,35.49168902635574,4254.155078267787,10.0,user-specified,
+221_bones,,,,,,,,no valid slices found
+221_merged,,,,,,,,no valid slices found
+221_soft,,,,,,,,no valid slices found
+222(1),1.2131147540983607,1.0100583431110186,12.0,48.838088512420654,3002.8351237520733,12.0,user-specified,
+222,0.9801324503311258,0.8504955618944028,10.0,26.215276777744293,1918.1226075656994,10.0,user-specified,
+222_bones,,,,,,,,no valid slices found
+222_merged,,,,,,,,no valid slices found
+222_soft,,,,,,,,no valid slices found
+223,1.1484848484848484,1.008071449402164,10.0,67.62307673692703,7733.7195190447155,10.0,user-specified,
+223_bones,,,,,,,,no valid slices found
+223_merged,,,,,,,,no valid slices found
+223_soft,,,,,,,,no valid slices found
+224(1),1.1607142857142858,0.8873895842903204,12.0,31.972790211439133,1529.795886959889,12.0,user-specified,
+224,0.9612903225806452,0.7999999163182749,10.0,19.467249363660812,2244.8163960210018,10.0,user-specified,
+224_bones,,,,,,,,no valid slices found
+224_merged,,,,,,,,no valid slices found
+224_soft,,,,,,,,no valid slices found
+225(1),0.9832214765100671,0.7664864839075753,10.0,67.57369846105576,3219.591770634899,12.0,user-specified,
+225,0.8075221238938053,0.7275299358076505,8.0,79.9181815981865,5442.531089353172,10.0,user-specified,
+225_bones,,,,,,,,no valid slices found
+225_merged,,,,,,,,no valid slices found
+225_soft,,,,,,,,no valid slices found
+226(1),1.0471311475409837,0.8961782638233413,12.0,85.7142886519432,4068.5033668224232,12.0,user-specified,
+226,0.9391891891891891,0.8019915473493701,9.0,24.795128136873245,2868.395559724326,10.0,user-specified,
+226_bones,,,,,,,,no valid slices found
+226_merged,,,,,,,,no valid slices found
+226_soft,,,,,,,,no valid slices found
+227(1),1.5975609756097562,1.1836804065910698,12.0,21.510794460773468,1621.4506371663188,12.0,user-specified,
+227,1.1851851851851851,0.8838036612248175,10.0,37.25579470396042,4756.333581824482,10.0,user-specified,
+227_bones,,,,,,,,no valid slices found
+227_merged,,,,,,,,no valid slices found
+227_soft,,,,,,,,no valid slices found
+228(1),1.309090909090909,1.1818456302701703,12.0,27.5,1941.3000771403313,12.0,user-specified,
+228,1.5614035087719298,1.2178613262132,10.0,24.671052128076553,4449.940167131005,10.0,user-specified,
+228_bones,,,,,,,,no valid slices found
+228_merged,,,,,,,,no valid slices found
+228_soft,,,,,,,,no valid slices found
+229(1),1.7244897959183674,1.311581549320121,12.0,24.5,2195.9999418258667,12.0,user-specified,
+229,2.1677018633540373,1.848485330874673,10.0,37.222990930080414,14890.827016455914,10.0,user-specified,
+229_bones,,,,,,,,no valid slices found
+229_merged,,,,,,,,no valid slices found
+229_soft,,,,,,,,no valid slices found
+22_bones,,,,,,,,no valid slices found
+22_merged,,,,,,,,no valid slices found
+22_soft,,,,,,,,no valid slices found
+23(1),1.1919642857142858,0.8470291099824722,10.0,60.6648231446743,2688.448906908406,12.0,user-specified,
+23,2.7224770642201834,1.7337485297729707,10.0,61.3125,11253.706476911902,10.0,user-specified,
+231(1),1.0276073619631902,0.859580743253472,12.0,73.92290502786636,3628.5713540750835,12.0,user-specified,
+231,1.4655172413793103,1.0318275918842716,10.0,11.885268032550812,1624.074382412893,10.0,user-specified,
+231_bones,,,,,,,,no valid slices found
+231_merged,,,,,,,,no valid slices found
+231_soft,,,,,,,,no valid slices found
+233(1),1.2661290322580645,1.0721907645679523,12.0,41.75,2620.8001041412354,12.0,user-specified,
+233,1.6958762886597938,1.4176439556629532,10.0,83.96814233064651,15505.529732717567,10.0,user-specified,
+233_bones,,,,,,,,no valid slices found
+233_merged,,,,,,,,no valid slices found
+233_soft,,,,,,,,no valid slices found
+236(1),1.2034632034632036,1.038314505287994,12.0,71.40465354919434,3670.7886060040114,12.0,user-specified,
+236,1.1597222222222223,0.9751288815221295,10.0,37.5,6296.677085757256,10.0,user-specified,
+236_bones,,,,,,,,no valid slices found
+236_merged,,,,,,,,no valid slices found
+236_soft,,,,,,,,no valid slices found
+237,1.4285714285714286,1.0351235918078023,10.0,2.4724510312080383,477.5925619976979,10.0,user-specified,
+237_bones,,,,,,,,no valid slices found
+237_merged,,,,,,,,no valid slices found
+237_soft,,,,,,,,no valid slices found
+238(1),1.4982758620689656,1.2531808215075333,12.0,104.42733764648438,6543.660069326052,12.0,user-specified,
+238,1.8975155279503106,1.7627308116619649,9.0,23.9776611328125,8116.072256125335,9.0,user-specified,
+238_bones,,,,,,,,no valid slices found
+238_merged,,,,,,,,no valid slices found
+238_soft,,,,,,,,no valid slices found
+239,2.0971563981042656,1.7197411203152175,10.0,95.56023235619068,18928.59357534611,10.0,user-specified,
+239_bones,,,,,,,,no valid slices found
+239_merged,,,,,,,,no valid slices found
+239_soft,,,,,,,,no valid slices found
+23_bones,,,,,,,,no valid slices found
+23_merged,,,,,,,,no valid slices found
+23_soft,,,,,,,,no valid slices found
+24(1),2.3559322033898304,1.5049578361928384,12.0,46.2888018488884,3369.9191454211964,12.0,user-specified,
+24,3.216666666666667,1.5239569821571897,10.0,106.08758211135864,72833.14813353159,10.0,user-specified,
+240(1),1.150197628458498,1.0141256343540461,12.0,78.81457042694092,4548.783226756691,12.0,user-specified,
+240,1.2307692307692308,1.0673371193044727,10.0,25.390625,3385.934241116047,10.0,user-specified,
+240_bones,,,,,,,,no valid slices found
+240_merged,,,,,,,,no valid slices found
+240_soft,,,,,,,,no valid slices found
+241(1),1.4,1.2199624213404927,12.0,42.5,2968.1999213695526,12.0,user-specified,
+241,1.6504065040650406,1.1595849370140194,10.0,34.62603807449341,5227.741384207593,10.0,user-specified,
+241_bones,,,,,,,,no valid slices found
+241_merged,,,,,,,,no valid slices found
+241_soft,,,,,,,,no valid slices found
+242(1),1.1754385964912282,0.9934996977006362,12.0,35.73407390713692,2052.216183614203,12.0,user-specified,
+242,1.8267716535433072,1.1672265450942703,10.0,17.859375,2093.915618956089,10.0,user-specified,
+242_bones,,,,,,,,no valid slices found
+242_merged,,,,,,,,no valid slices found
+242_soft,,,,,,,,no valid slices found
+243(1),1.1265822784810127,1.0218247394560331,12.0,25.0,1539.8999592065811,12.0,user-specified,
+243,1.3333333333333333,1.026904383869475,10.0,20.342797368764877,2762.181168763728,10.0,user-specified,
+243_bones,,,,,,,,no valid slices found
+243_merged,,,,,,,,no valid slices found
+243_soft,,,,,,,,no valid slices found
+244(1),1.5636363636363637,1.2423529464086314,12.0,65.27777528762817,4512.291386302981,12.0,user-specified,
+244,1.6862348178137652,1.184038661468065,10.0,192.96875,39716.13778620958,10.0,user-specified,
+244_bones,,,,,,,,no valid slices found
+244_merged,,,,,,,,no valid slices found
+244_soft,,,,,,,,no valid slices found
+245(1),1.1508379888268156,0.977892659018924,12.0,29.75,2012.3999466896057,12.0,user-specified,
+245,1.621212121212121,1.1762169397221858,10.0,28.56648141145706,5339.570448863014,10.0,user-specified,
+245_bones,,,,,,,,no valid slices found
+245_merged,,,,,,,,no valid slices found
+245_soft,,,,,,,,no valid slices found
+248,1.6428571428571428,1.0405506995926,9.0,1.7307157218456268,377.44532552623576,10.0,user-specified,
+248_bones,,,,,,,,no valid slices found
+248_merged,,,,,,,,no valid slices found
+248_soft,,,,,,,,no valid slices found
+249,1.8235294117647058,1.0563310956779015,7.0,1.7307157218456268,280.33496605060657,10.0,user-specified,
+249_bones,,,,,,,,no valid slices found
+249_merged,,,,,,,,no valid slices found
+249_soft,,,,,,,,no valid slices found
+24_bones,,,,,,,,no valid slices found
+24_merged,,,,,,,,no valid slices found
+24_soft,,,,,,,,no valid slices found
+25(1),,,,,,,,no valid slices found
+25,1.34,0.8948653239205863,8.0,9.51279103755951,853.8381385455799,10.0,user-specified,
+250,1.24,0.8460218330890946,8.0,2.966941237449646,280.5653417049786,10.0,user-specified,
+250_bones,,,,,,,,no valid slices found
+250_merged,,,,,,,,no valid slices found
+250_soft,,,,,,,,no valid slices found
+251,1.8679245283018868,1.3939805354968509,10.0,34.875,8054.600992843509,10.0,user-specified,
+251_bones,,,,,,,,no valid slices found
+251_merged,,,,,,,,no valid slices found
+251_soft,,,,,,,,no valid slices found
+252,1.6666666666666667,0.9781618381618381,8.0,2.966941237449646,349.94926593002367,10.0,user-specified,
+252_bones,,,,,,,,no valid slices found
+252_merged,,,,,,,,no valid slices found
+252_soft,,,,,,,,no valid slices found
+253,1.3636363636363635,1.0614772832205601,10.0,3.21418634057045,422.3116088263692,10.0,user-specified,
+253_bones,,,,,,,,no valid slices found
+253_merged,,,,,,,,no valid slices found
+253_soft,,,,,,,,no valid slices found
+254(1),1.2943396226415094,1.099486730232002,12.0,89.25581693649292,4990.14451077067,12.0,user-specified,
+254,1.5668789808917198,1.1140990316894115,10.0,61.328125,8972.345298156142,10.0,user-specified,
+254_bones,,,,,,,,no valid slices found
+254_merged,,,,,,,,no valid slices found
+254_soft,,,,,,,,no valid slices found
+255,1.52,1.0906110232534254,10.0,3.090563789010048,432.90725819478905,10.0,user-specified,
+255_bones,,,,,,,,no valid slices found
+255_merged,,,,,,,,no valid slices found
+255_soft,,,,,,,,no valid slices found
+256(1),2.528497409326425,2.1587728771489445,12.0,75.60206389427185,10899.55194597066,12.0,user-specified,
+256,1.076829268292683,0.9356250416305972,9.0,284.845119163394,26787.46571721884,10.0,user-specified,
+256_bones,,,,,,,,no valid slices found
+256_merged,,,,,,,,no valid slices found
+256_soft,,,,,,,,no valid slices found
+257,1.1379310344827587,0.9762735839287563,10.0,3.090563789010048,420.59574120423156,10.0,user-specified,
+257_bones,,,,,,,,no valid slices found
+257_merged,,,,,,,,no valid slices found
+257_soft,,,,,,,,no valid slices found
+258,0.7674418604651163,0.5758683827507055,2.0,12.968310192227364,845.1804135523307,10.0,user-specified,
+258_bones,,,,,,,,no valid slices found
+258_merged,,,,,,,,no valid slices found
+258_soft,,,,,,,,no valid slices found
+259,1.676706827309237,1.5318072688289444,10.0,70.03125,15031.409511297941,10.0,user-specified,
+259_bones,,,,,,,,no valid slices found
+259_merged,,,,,,,,no valid slices found
+259_soft,,,,,,,,no valid slices found
+25_bones,,,,,,,,no valid slices found
+25_merged,,,,,,,,no valid slices found
+25_soft,,,,,,,,no valid slices found
+26(1),,,,,,,,no valid slices found
+26,1.0516129032258064,0.8169179981505735,9.0,19.02558207511902,2447.815518045558,10.0,user-specified,
+261(1),1.9333333333333333,1.4045382836552192,12.0,62.49999761581421,4631.458380179262,12.0,user-specified,
+261,0.9191489361702128,0.7453938657579758,6.0,178.90625,28129.191952571273,10.0,user-specified,
+261_bones,,,,,,,,no valid slices found
+261_merged,,,,,,,,no valid slices found
+261_soft,,,,,,,,no valid slices found
+262,1.7265415549597856,1.2819581595616674,10.0,41.625,8461.216958463192,10.0,user-specified,
+262_bones,,,,,,,,no valid slices found
+262_merged,,,,,,,,no valid slices found
+262_soft,,,,,,,,no valid slices found
+263(1),2.0961538461538463,1.6693212258809247,12.0,52.08333134651184,5467.916721973143,12.0,user-specified,
+263,1.3488372093023255,0.9670150099070154,10.0,117.578125,36888.84016647935,10.0,user-specified,
+263_bones,,,,,,,,no valid slices found
+263_merged,,,,,,,,no valid slices found
+263_soft,,,,,,,,no valid slices found
+265,1.2653061224489797,0.8073203510396052,7.0,7.475849404931068,973.4962098222131,10.0,user-specified,
+265_bones,,,,,,,,no valid slices found
+265_merged,,,,,,,,no valid slices found
+265_soft,,,,,,,,no valid slices found
+266,1.1538461538461537,0.8038508512070826,8.0,3.3378088921308517,474.2678531360245,10.0,user-specified,
+266_bones,,,,,,,,no valid slices found
+266_merged,,,,,,,,no valid slices found
+266_soft,,,,,,,,no valid slices found
+267,1.5142857142857142,0.9477464123087692,9.0,0.49449020624160767,308.01461912649665,10.0,user-specified,
+267_bones,,,,,,,,no valid slices found
+267_merged,,,,,,,,no valid slices found
+267_soft,,,,,,,,no valid slices found
+268,1.21875,0.9178963447180051,10.0,3.8322990983724594,510.2728465054011,10.0,user-specified,
+268_bones,,,,,,,,no valid slices found
+268_merged,,,,,,,,no valid slices found
+268_soft,,,,,,,,no valid slices found
+269,1.5511811023622046,1.0756013352266929,7.0,17.859375,2126.5680161118507,7.0,user-specified,
+269_bones,,,,,,,,no valid slices found
+269_merged,,,,,,,,no valid slices found
+269_soft,,,,,,,,no valid slices found
+26_bones,,,,,,,,no valid slices found
+26_merged,,,,,,,,no valid slices found
+26_soft,,,,,,,,no valid slices found
+27(1),1.1384615384615384,0.9162458295217905,12.0,43.868728280067444,1984.216245387156,12.0,user-specified,
+27,0.8941176470588236,0.7638655164604282,8.0,21.6796875,1763.3064555935562,10.0,user-specified,
+271,2.593390804597701,2.319945146506938,10.0,94.29931640625,24438.05007787887,10.0,user-specified,
+271_bones,,,,,,,,no valid slices found
+271_merged,,,,,,,,no valid slices found
+271_soft,,,,,,,,no valid slices found
+272,1.5714285714285714,1.1982768987285115,9.0,3.21418634057045,507.51948545128585,10.0,user-specified,
+272_bones,,,,,,,,no valid slices found
+272_merged,,,,,,,,no valid slices found
+272_soft,,,,,,,,no valid slices found
+273(1),1.4907749077490775,1.1859041328171576,12.0,91.27670335769653,5684.10680118109,12.0,user-specified,
+273,1.5944055944055944,1.1328780885046563,10.0,55.859375,9904.484448581934,10.0,user-specified,
+273_bones,,,,,,,,no valid slices found
+273_merged,,,,,,,,no valid slices found
+273_soft,,,,,,,,no valid slices found
+274,0.9130434782608695,0.7589976616555478,7.0,4.944902062416077,592.0256924120711,10.0,user-specified,
+274_bones,,,,,,,,no valid slices found
+274_merged,,,,,,,,no valid slices found
+274_soft,,,,,,,,no valid slices found
+275,1.1612903225806452,0.7956603692272524,7.0,3.5850539952516556,429.26902010513317,10.0,user-specified,
+275_bones,,,,,,,,no valid slices found
+275_merged,,,,,,,,no valid slices found
+275_soft,,,,,,,,no valid slices found
+276,0.9761904761904762,0.8334432408858159,9.0,3.21418634057045,423.0126878332711,10.0,user-specified,
+276_bones,,,,,,,,no valid slices found
+276_merged,,,,,,,,no valid slices found
+276_soft,,,,,,,,no valid slices found
+277(1),1.530799475753604,1.275578185091898,12.0,181.9133758544922,10734.84405264935,12.0,user-specified,
+277,1.593681917211329,1.327394294299372,10.0,113.4613037109375,15678.004235884873,10.0,user-specified,
+277_bones,,,,,,,,no valid slices found
+277_merged,,,,,,,,no valid slices found
+277_soft,,,,,,,,no valid slices found
+27_bones,,,,,,,,no valid slices found
+27_merged,,,,,,,,no valid slices found
+27_soft,,,,,,,,no valid slices found
+28(1),1.4027303754266212,1.1985278665069388,12.0,82.80000329017639,4684.284304587366,12.0,user-specified,
+28,1.7352941176470589,1.5126510926685952,10.0,68.115234375,11366.579340887256,10.0,user-specified,
+28_bones,,,,,,,,no valid slices found
+28_merged,,,,,,,,no valid slices found
+28_soft,,,,,,,,no valid slices found
+29(1),,,,,,,,no valid slices found
+29,0.7784431137724551,0.6335602025475726,3.0,31.77272206544876,2827.7920486246703,10.0,user-specified,
+29_bones,,,,,,,,no valid slices found
+29_merged,,,,,,,,no valid slices found
+29_soft,,,,,,,,no valid slices found
+2_bones,,,,,,,,no valid slices found
+2_cord,0.36633663366336633,0.07119503887478804,0.0,9.765625,8870.268146274611,10.0,user-specified,
+2_merged,,,,,,,,no valid slices found
+2_soft,,,,,,,,no valid slices found
+3(1),1.1931330472103003,1.0314396927162648,12.0,94.63975930213928,4937.324416470403,12.0,user-specified,
+3,1.85,1.2394325796297265,10.0,29.296875,4090.23416636046,10.0,user-specified,
+30(1),1.2718446601941749,0.962687060435325,12.0,28.53185746073723,1479.9723836398196,12.0,user-specified,
+30,3.409893992932862,2.303505120558388,10.0,32.0625,8455.61761379242,10.0,user-specified,
+30_bones,,,,,,,,no valid slices found
+30_merged,,,,,,,,no valid slices found
+30_soft,,,,,,,,no valid slices found
+31(1),1.7,1.2542420823989602,12.0,52.901487827301025,4651.174250664592,12.0,user-specified,
+31,12.4,2.8439411516771655,10.0,10.350008010864258,31366.404937189098,10.0,user-specified,
+31_bones,,,,,,,,no valid slices found
+31_merged,,,,,,,,no valid slices found
+31_soft,,,,,,,,no valid slices found
+32(1),1.3664596273291925,1.1472402052724398,12.0,64.86545300483704,4090.351677049155,12.0,user-specified,
+32,1.7674418604651163,1.355377137147939,10.0,26.2451171875,8486.300184158608,10.0,user-specified,
+32_bones,,,,,,,,no valid slices found
+32_merged,,,,,,,,no valid slices found
+32_soft,,,,,,,,no valid slices found
+33(1),1.4537037037037037,1.0790917688386785,12.0,41.566442012786865,2076.5903126118183,12.0,user-specified,
+33,2.566666666666667,2.1119233022603177,10.0,37.6736096739769,16725.127632942975,10.0,user-specified,
+33_bones,,,,,,,,no valid slices found
+33_merged,,,,,,,,no valid slices found
+33_soft,,,,,,,,no valid slices found
+34(1),1.2893401015228427,0.9273329440584471,12.0,53.185598373413086,2396.8422420652296,12.0,user-specified,
+34,3.308270676691729,2.4539623527063674,9.0,18.703125,5799.893359556794,9.0,user-specified,
+34_bones,,,,,,,,no valid slices found
+34_merged,,,,,,,,no valid slices found
+34_soft,,,,,,,,no valid slices found
+35(1),1.2822299651567943,0.9084899098731215,12.0,79.5013892352581,3550.471116773971,12.0,user-specified,
+35,1.625979843225084,1.2843707275654521,10.0,79.59375,15527.12626862526,10.0,user-specified,
+35_bones,,,,,,,,no valid slices found
+35_merged,,,,,,,,no valid slices found
+35_soft,,,,,,,,no valid slices found
+36(1),1.3410404624277457,1.1140658696491867,12.0,74.96744978427887,4685.465750129276,12.0,user-specified,
+36,2.314814814814815,1.4215236818548682,10.0,32.958984375,5444.6507708053105,10.0,user-specified,
+36_bones,,,,,,,,no valid slices found
+36_merged,,,,,,,,no valid slices found
+36_soft,,,,,,,,no valid slices found
+37(1),,,,,,,,no valid slices found
+37,0.9133333333333333,0.7240221222142836,5.0,27.777349829673767,1442.9092161933545,10.0,user-specified,
+37_bones,,,,,,,,no valid slices found
+37_merged,,,,,,,,no valid slices found
+37_soft,,,,,,,,no valid slices found
+38(1),1.3982300884955752,1.19321002522768,12.0,28.25,2158.200085759163,12.0,user-specified,
+38,2.116883116883117,1.5227366395969966,10.0,33.327561646699905,7075.282937959175,10.0,user-specified,
+38_bones,,,,,,,,no valid slices found
+38_merged,,,,,,,,no valid slices found
+38_soft,,,,,,,,no valid slices found
+39(1),1.2081911262798635,1.0527910198048582,12.0,77.13049840927124,5293.580349117808,12.0,user-specified,
+39,1.2736842105263158,1.0216282735726858,10.0,24.238226652145386,3993.586308186884,10.0,user-specified,
+39_bones,,,,,,,,no valid slices found
+39_merged,,,,,,,,no valid slices found
+39_soft,,,,,,,,no valid slices found
+3_bones,,,,,,,,no valid slices found
+3_merged,,,,,,,,no valid slices found
+3_soft,,,,,,,,no valid slices found
+4(1),1.0508474576271187,0.9006345992925002,12.0,35.93861201405525,1562.5702932423856,12.0,user-specified,
+4,1.1626506024096386,0.7708301613967727,7.0,16.2109375,1425.4055387340486,10.0,user-specified,
+40,1.813953488372093,1.4547452913729773,10.0,15.581717133522034,3487.0249358535925,10.0,user-specified,
+40_bones,,,,,,,,no valid slices found
+40_merged,,,,,,,,no valid slices found
+40_soft,,,,,,,,no valid slices found
+41(1),1.237037037037037,1.0776634562470782,11.0,71.77734553813934,3388.050265886407,11.0,user-specified,
+41,1.4594594594594594,1.153951123172844,10.0,22.5830078125,5038.44914259389,10.0,user-specified,
+41_bones,,,,,,,,no valid slices found
+41_merged,,,,,,,,no valid slices found
+41_soft,,,,,,,,no valid slices found
+42(1),1.1837455830388692,0.9632390249721227,12.0,136.64279854297638,7479.678033906655,12.0,user-specified,
+42,1.2714285714285714,1.0770872233334523,10.0,38.4521484375,6482.5132477562875,10.0,user-specified,
+42_bones,,,,,,,,no valid slices found
+42_merged,,,,,,,,no valid slices found
+42_soft,,,,,,,,no valid slices found
+43,1.519163763066202,1.2015949828456054,10.0,43.78711794316769,4404.047899680646,10.0,user-specified,
+43_bones,,,,,,,,no valid slices found
+43_merged,,,,,,,,no valid slices found
+43_soft,,,,,,,,no valid slices found
+44(1),2.3333333333333335,1.6610113981882633,12.0,48.178140699863434,4657.409068694974,12.0,user-specified,
+44,5.021739130434782,2.3029325122153192,10.0,23.805018424987793,28791.52545912158,10.0,user-specified,
+44_bones,,,,,,,,no valid slices found
+44_merged,,,,,,,,no valid slices found
+44_soft,,,,,,,,no valid slices found
+45(1),,,,,,,,no valid slices found
+45,0.8074074074074075,0.6900614745054299,5.0,27.396838188171387,2976.883866743365,10.0,user-specified,
+45_bones,,,,,,,,no valid slices found
+45_merged,,,,,,,,no valid slices found
+45_soft,,,,,,,,no valid slices found
+46(1),1.3272727272727274,0.9651971859469782,12.0,116.97048902511597,5435.619099971342,12.0,user-specified,
+46,1.5303030303030303,1.1600778470814,9.0,35.400390625,8085.774444043636,10.0,user-specified,
+46_bones,,,,,,,,no valid slices found
+46_merged,,,,,,,,no valid slices found
+46_soft,,,,,,,,no valid slices found
+47(1),1.1655844155844155,1.0190603857700058,12.0,54.75,3101.4001232385635,12.0,user-specified,
+47,1.0,0.7815220367941219,8.0,40.25276926159859,6650.159133070659,10.0,user-specified,
+47_bones,,,,,,,,no valid slices found
+47_merged,,,,,,,,no valid slices found
+47_soft,,,,,,,,no valid slices found
+48(1),1.2384105960264902,1.0735095976277098,11.0,66.4605051279068,3279.2677094467604,11.0,user-specified,
+48,1.2857142857142858,1.0775178541277255,10.0,31.73828125,4673.325053299777,10.0,user-specified,
+48_bones,,,,,,,,no valid slices found
+48_merged,,,,,,,,no valid slices found
+48_soft,,,,,,,,no valid slices found
+49(1),1.223809523809524,1.0716319246570267,11.0,84.0060784816742,3951.2631790658666,11.0,user-specified,
+49,1.8082191780821917,1.3632503906364692,10.0,39.6728515625,5523.105876054615,10.0,user-specified,
+49_bones,,,,,,,,no valid slices found
+49_merged,,,,,,,,no valid slices found
+49_soft,,,,,,,,no valid slices found
+4_bones,,,,,,,,no valid slices found
+4_merged,,,,,,,,no valid slices found
+4_soft,,,,,,,,no valid slices found
+5(1),1.2108433734939759,0.8619203922863634,10.0,45.9833819270134,2601.6067966886512,12.0,user-specified,
+5,2.303030303030303,1.8295350915052435,10.0,50.34375,11679.917772844434,10.0,user-specified,
+50(1),1.2974683544303798,1.1525092647291408,12.0,25.0,1687.5000670552254,12.0,user-specified,
+50,1.5416666666666667,1.2572013859412947,10.0,26.83517950773239,2940.5727671379905,10.0,user-specified,
+50_bones,,,,,,,,no valid slices found
+50_merged,,,,,,,,no valid slices found
+50_soft,,,,,,,,no valid slices found
+51(1),1.3409090909090908,1.072273806600336,12.0,33.0,2371.5000942349434,12.0,user-specified,
+51,1.0138888888888888,0.7803391012329735,7.0,31.163434267044067,3593.2931559737644,10.0,user-specified,
+51_bones,,,,,,,,no valid slices found
+51_merged,,,,,,,,no valid slices found
+51_soft,,,,,,,,no valid slices found
+52(1),1.7236842105263157,1.293799647027041,12.0,36.75,2725.1999278068542,12.0,user-specified,
+52,1.4305555555555556,1.1434077765253834,10.0,31.163434267044067,4317.060482599922,10.0,user-specified,
+52_bones,,,,,,,,no valid slices found
+52_merged,,,,,,,,no valid slices found
+52_soft,,,,,,,,no valid slices found
+53(1),1.4798206278026906,1.179714063285257,12.0,39.0,2547.8999325037003,12.0,user-specified,
+53,1.2105263157894737,0.9350368136379237,9.0,28.99930688738823,4608.2209798038675,10.0,user-specified,
+53_bones,,,,,,,,no valid slices found
+53_merged,,,,,,,,no valid slices found
+53_soft,,,,,,,,no valid slices found
+54(1),1.4271844660194175,1.2099030502555783,12.0,25.75,1935.9000769257545,12.0,user-specified,
+54,1.203125,0.9111597369125508,10.0,18.17866998910904,2777.092824053274,10.0,user-specified,
+54_bones,,,,,,,,no valid slices found
+54_merged,,,,,,,,no valid slices found
+54_soft,,,,,,,,no valid slices found
+55,1.0734157650695517,0.9633728628623407,10.0,66.87980039417744,14851.491770955869,10.0,user-specified,
+55_bones,,,,,,,,no valid slices found
+55_merged,,,,,,,,no valid slices found
+55_soft,,,,,,,,no valid slices found
+56(1),1.6105263157894736,1.2737307768838158,12.0,23.75,2803.4999257326126,12.0,user-specified,
+56,1.7346938775510203,1.4909149468831777,10.0,26.402354031801224,7440.193319916537,10.0,user-specified,
+56_bones,,,,,,,,no valid slices found
+56_merged,,,,,,,,no valid slices found
+56_soft,,,,,,,,no valid slices found
+57(1),,,,,,,,no valid slices found
+57,0.7747035573122529,0.6392971904416475,4.0,39.00244325399399,2664.9103492425124,10.0,user-specified,
+57_bones,,,,,,,,no valid slices found
+57_merged,,,,,,,,no valid slices found
+57_soft,,,,,,,,no valid slices found
+58,1.1258992805755397,1.0213828230448143,10.0,74.79164369404316,16699.665532094135,10.0,user-specified,
+58_bones,,,,,,,,no valid slices found
+58_merged,,,,,,,,no valid slices found
+58_soft,,,,,,,,no valid slices found
+59(1),1.3058419243986255,1.09723665203547,11.0,146.21311128139496,7169.121898800163,11.0,user-specified,
+59,1.875,1.3953632012174837,10.0,34.1796875,8317.758281482384,10.0,user-specified,
+59_bones,,,,,,,,no valid slices found
+59_merged,,,,,,,,no valid slices found
+59_soft,,,,,,,,no valid slices found
+5_bones,,,,,,,,no valid slices found
+5_merged,,,,,,,,no valid slices found
+5_soft,,,,,,,,no valid slices found
+6(1),1.2347826086956522,0.9865047764210769,12.0,61.143664717674255,3357.265719019288,12.0,user-specified,
+6,1.8113207547169812,1.2234729794463148,10.0,25.634765625,3941.4972765371203,10.0,user-specified,
+60(1),1.3037383177570094,1.1247638624893221,12.0,40.75,2546.999932527542,12.0,user-specified,
+60,1.4871794871794872,0.9914499700057686,10.0,16.880193561315536,3977.0766049323165,10.0,user-specified,
+60_bones,,,,,,,,no valid slices found
+60_merged,,,,,,,,no valid slices found
+60_soft,,,,,,,,no valid slices found
+61(1),1.3314285714285714,1.0767027930882127,11.0,80.81597423553467,3947.754064342007,11.0,user-specified,
+61,1.58,1.3203985303641645,10.0,22.5830078125,5445.563006796874,10.0,user-specified,
+61_bones,,,,,,,,no valid slices found
+61_merged,,,,,,,,no valid slices found
+61_soft,,,,,,,,no valid slices found
+62(1),1.5833333333333333,1.30797315362116,12.0,29.5,2419.199935913086,12.0,user-specified,
+62,1.8869565217391304,1.4480178681708824,10.0,36.35733997821808,8558.41909688784,10.0,user-specified,
+62_bones,,,,,,,,no valid slices found
+62_merged,,,,,,,,no valid slices found
+62_soft,,,,,,,,no valid slices found
+63(1),1.2619047619047619,0.9995863490384203,12.0,28.571429550647736,2137.1428132662695,12.0,user-specified,
+63,1.4406779661016949,1.1881444169294022,10.0,9.51279103755951,1333.6752834158078,10.0,user-specified,
+63_bones,,,,,,,,no valid slices found
+63_merged,,,,,,,,no valid slices found
+63_soft,,,,,,,,no valid slices found
+64(1),1.3054187192118227,1.1064311585736561,12.0,48.5,2757.5999269485474,12.0,user-specified,
+64,1.7118644067796611,1.263474480614807,10.0,30.7306087911129,6818.374293388982,10.0,user-specified,
+64_bones,,,,,,,,no valid slices found
+64_merged,,,,,,,,no valid slices found
+64_soft,,,,,,,,no valid slices found
+65(1),1.7335243553008597,1.59353397598164,12.0,137.1386275291443,9688.642873386814,12.0,user-specified,
+65,1.7135416666666667,1.5995244122690853,10.0,153.48376533389091,40284.62068959733,10.0,user-specified,
+65_bones,,,,,,,,no valid slices found
+65_merged,,,,,,,,no valid slices found
+65_soft,,,,,,,,no valid slices found
+66(1),1.348314606741573,1.0867375179466758,11.0,94.63975930213928,5803.198414687064,11.0,user-specified,
+66,1.530612244897959,1.2607455954453497,10.0,29.9072265625,5257.085463381372,10.0,user-specified,
+66_bones,,,,,,,,no valid slices found
+66_merged,,,,,,,,no valid slices found
+66_soft,,,,,,,,no valid slices found
+67,1.0921052631578947,0.934589499528359,10.0,31.02926044166088,10860.84626479919,10.0,user-specified,
+67_bones,,,,,,,,no valid slices found
+67_merged,,,,,,,,no valid slices found
+67_soft,,,,,,,,no valid slices found
+68(1),1.07909604519774,0.9051980304623813,12.0,40.99723207950592,1928.8089743545518,12.0,user-specified,
+68,2.466666666666667,2.0960583105798807,10.0,42.1875,10856.135422870517,10.0,user-specified,
+68_bones,,,,,,,,no valid slices found
+68_merged,,,,,,,,no valid slices found
+68_soft,,,,,,,,no valid slices found
+69(1),,,,,,,,no valid slices found
+69,1.0342465753424657,0.8220046197035018,9.0,23.211210131645203,3875.988965052621,10.0,user-specified,
+69_bones,,,,,,,,no valid slices found
+69_merged,,,,,,,,no valid slices found
+69_soft,,,,,,,,no valid slices found
+6_bones,,,,,,,,no valid slices found
+6_merged,,,,,,,,no valid slices found
+6_soft,,,,,,,,no valid slices found
+7(1),1.3132530120481927,1.1423866743410984,12.0,27.75,2084.399944782257,12.0,user-specified,
+7,1.6071428571428572,1.2770433986898797,10.0,12.119113326072693,2873.465213758677,10.0,user-specified,
+73(1),1.6181818181818182,1.3281493668257691,12.0,90.36064147949219,5453.967969287987,12.0,user-specified,
+73,2.254416961130742,1.8283943194933585,10.0,14.5843505859375,5880.012415922829,10.0,user-specified,
+73_bones,,,,,,,,no valid slices found
+73_merged,,,,,,,,no valid slices found
+73_soft,,,,,,,,no valid slices found
+74(1),1.2375886524822695,1.1009149138099266,12.0,85.2140440940857,5433.476468017532,12.0,user-specified,
+74,1.4795918367346939,1.2304025020363973,10.0,38.28125,4709.572388231754,10.0,user-specified,
+74_bones,,,,,,,,no valid slices found
+74_merged,,,,,,,,no valid slices found
+74_soft,,,,,,,,no valid slices found
+75,0.6907216494845361,0.5265070778065644,1.0,14.799130454659462,1738.840141819486,10.0,user-specified,
+75_bones,,,,,,,,no valid slices found
+75_merged,,,,,,,,no valid slices found
+75_soft,,,,,,,,no valid slices found
+76(1),1.4428571428571428,1.0235954361021158,12.0,15.87301641702652,1537.1428255845628,12.0,user-specified,
+76,1.0410958904109588,0.7855905831424791,5.0,13.888674914836884,1428.644420598087,8.0,user-specified,
+76_bones,,,,,,,,no valid slices found
+76_merged,,,,,,,,no valid slices found
+76_soft,,,,,,,,no valid slices found
+77(1),1.6258503401360545,1.1519808783387386,12.0,36.75,2368.79993724823,12.0,user-specified,
+77,1.1428571428571428,1.0164418207754427,10.0,28.133655935525894,2625.5196740257384,10.0,user-specified,
+77_bones,,,,,,,,no valid slices found
+77_merged,,,,,,,,no valid slices found
+77_soft,,,,,,,,no valid slices found
+78(1),1.4698795180722892,1.160044982499674,12.0,32.25,2213.0999413728714,12.0,user-specified,
+78,1.6,1.052239039445371,9.0,15.148891657590866,2430.1533544276035,10.0,user-specified,
+78_bones,,,,,,,,no valid slices found
+78_merged,,,,,,,,no valid slices found
+78_soft,,,,,,,,no valid slices found
+79(1),1.2146341463414634,0.996560311524093,12.0,168.0121569633484,9385.128007019595,12.0,user-specified,
+79,1.5529411764705883,1.2851319976349944,10.0,50.6591796875,14336.55701810494,10.0,user-specified,
+79_bones,,,,,,,,no valid slices found
+79_merged,,,,,,,,no valid slices found
+79_soft,,,,,,,,no valid slices found
+7_bones,,,,,,,,no valid slices found
+7_merged,,,,,,,,no valid slices found
+7_soft,,,,,,,,no valid slices found
+8(1),1.187214611872146,0.9232941654056918,12.0,60.6648231446743,3086.0943589672825,12.0,user-specified,
+8,2.34070796460177,1.7590057480098449,10.0,63.5625,12170.747070997953,10.0,user-specified,
+80(1),1.4940239043824701,1.2475622652363254,12.0,43.0,3113.9999175071716,12.0,user-specified,
+80,1.6166666666666667,1.3031202259535566,10.0,19.477146416902542,6164.261989795674,10.0,user-specified,
+80_bones,,,,,,,,no valid slices found
+80_merged,,,,,,,,no valid slices found
+80_soft,,,,,,,,no valid slices found
+82,1.7777777777777777,1.0097111038688151,10.0,3.3378088921308517,497.06653745475273,10.0,user-specified,
+82_bones,,,,,,,,no valid slices found
+82_merged,,,,,,,,no valid slices found
+82_soft,,,,,,,,no valid slices found
+84(1),2.0721649484536084,1.413165663324561,12.0,73.68421518802643,5514.69654787243,12.0,user-specified,
+84,3.2436974789915967,1.7946457457607796,7.0,246.33019065856934,48361.963933150495,7.0,user-specified,
+84_bones,,,,,,,,no valid slices found
+84_merged,,,,,,,,no valid slices found
+84_soft,,,,,,,,no valid slices found
+85(1),2.389830508474576,1.6401888820745816,12.0,42.20008850097656,4448.461468314235,12.0,user-specified,
+85,2.2896825396825395,1.8221922551936198,10.0,24.4720458984375,5964.121227920987,10.0,user-specified,
+85_bones,,,,,,,,no valid slices found
+85_merged,,,,,,,,no valid slices found
+85_soft,,,,,,,,no valid slices found
+86(1),1.2427536231884058,1.126285859890815,12.0,65.5,4151.6998900175095,12.0,user-specified,
+86,1.7625,1.5277241870266747,10.0,64.92382138967514,14182.499095944104,10.0,user-specified,
+86_bones,,,,,,,,no valid slices found
+86_merged,,,,,,,,no valid slices found
+86_soft,,,,,,,,no valid slices found
+87(1),1.3357664233576643,1.168296784336539,12.0,28.75,2710.799928188324,12.0,user-specified,
+87,1.925233644859813,1.3245748970768187,9.0,29.864957839250565,5997.315731436604,10.0,user-specified,
+87_bones,,,,,,,,no valid slices found
+87_merged,,,,,,,,no valid slices found
+87_soft,,,,,,,,no valid slices found
+88,1.326086956521739,0.9874125559554334,8.0,6.2553025633096695,828.0707857067711,10.0,user-specified,
+88_bones,,,,,,,,no valid slices found
+88_merged,,,,,,,,no valid slices found
+88_soft,,,,,,,,no valid slices found
+89(1),1.5118110236220472,1.245127563006862,12.0,31.25,2547.8999325037003,12.0,user-specified,
+89,2.084507042253521,1.3944540991933905,10.0,20.775622844696045,4192.533781270652,10.0,user-specified,
+89_bones,,,,,,,,no valid slices found
+89_merged,,,,,,,,no valid slices found
+89_soft,,,,,,,,no valid slices found
+8_bones,,,,,,,,no valid slices found
+8_merged,,,,,,,,no valid slices found
+8_soft,,,,,,,,no valid slices found
+9(1),2.4603174603174605,1.7109080121891849,12.0,59.514173805713654,5028.380741502673,12.0,user-specified,
+9,1.4790823211875843,0.7388933729320534,4.0,57.960044860839844,24026.002993527796,10.0,user-specified,
+90(1),1.2758620689655173,0.994948939094639,12.0,29.25,1722.599954366684,12.0,user-specified,
+90,1.6849315068493151,1.4123851509307654,10.0,16.0145426094532,5873.164816333976,10.0,user-specified,
+90_bones,,,,,,,,no valid slices found
+90_merged,,,,,,,,no valid slices found
+90_soft,,,,,,,,no valid slices found
+91(1),1.3699186991869918,1.088077244646755,12.0,49.5,3225.600128173828,12.0,user-specified,
+91,1.0666666666666667,0.728405898316285,5.0,25.969528555870056,4373.89091189352,10.0,user-specified,
+91_bones,,,,,,,,no valid slices found
+91_merged,,,,,,,,no valid slices found
+91_soft,,,,,,,,no valid slices found
+92(1),1.3292181069958848,1.1641869495049355,12.0,72.72000288963318,4590.432298484805,12.0,user-specified,
+92,1.8376623376623376,1.4326553437984622,10.0,78.8818359375,14643.524196278304,10.0,user-specified,
+92_bones,,,,,,,,no valid slices found
+92_merged,,,,,,,,no valid slices found
+92_soft,,,,,,,,no valid slices found
+93(1),1.62987012987013,1.3840473762180114,12.0,35.25,2691.899928689003,12.0,user-specified,
+93,2.2962962962962963,1.491570067188819,10.0,26.402354031801224,8296.660736586206,10.0,user-specified,
+93_bones,,,,,,,,no valid slices found
+93_merged,,,,,,,,no valid slices found
+93_soft,,,,,,,,no valid slices found
+94(1),1.3351924149470162,1.2492440609282178,12.0,366.3623270690441,20363.20481936709,12.0,user-specified,
+94,0.4240506329113924,0.375912513654572,0.0,25.21900051832199,1255.6748823732844,10.0,user-specified,
+94_bones,,,,,,,,no valid slices found
+94_merged,,,,,,,,no valid slices found
+94_soft,,,,,,,,no valid slices found
+95(1),2.1070559610705595,1.7160983317542664,12.0,97.51319885253906,7948.064689230705,12.0,user-specified,
+95,2.018181818181818,1.6158988898812656,10.0,27.4383544921875,4364.254181954311,10.0,user-specified,
+95_bones,,,,,,,,no valid slices found
+95_merged,,,,,,,,no valid slices found
+95_soft,,,,,,,,no valid slices found
+96(1),1.450777202072539,1.180234873175504,12.0,41.75,2872.7999238967896,12.0,user-specified,
+96,1.33,1.2096626240877855,10.0,36.790165454149246,4021.2565663307387,10.0,user-specified,
+96_bones,,,,,,,,no valid slices found
+96_merged,,,,,,,,no valid slices found
+96_soft,,,,,,,,no valid slices found
+97,1.359616409163559,1.1319319797645733,10.0,121.02647797763348,13848.660931338012,10.0,user-specified,
+97_bones,,,,,,,,no valid slices found
+97_merged,,,,,,,,no valid slices found
+97_soft,,,,,,,,no valid slices found
+98(1),1.5769230769230769,1.1700403577144718,12.0,38.50978723168373,2180.101731641058,12.0,user-specified,
+98,2.695906432748538,1.7634690813215321,9.0,29.68749886751175,12422.004299273529,10.0,user-specified,
+98_bones,,,,,,,,no valid slices found
+98_merged,,,,,,,,no valid slices found
+98_soft,,,,,,,,no valid slices found
+99(1),0.0,0.0,0.0,34.46712136268616,0.0,12.0,user-specified,
+99,1.120879120879121,0.8289977724635544,9.0,17.313279688358307,1453.6505834628608,10.0,user-specified,
+99_bones,,,,,,,,no valid slices found
+99_merged,,,,,,,,no valid slices found
+99_soft,,,,,,,,no valid slices found
+9_bones,,,,,,,,no valid slices found
+9_merged,,,,,,,,no valid slices found
+9_soft,,,,,,,,no valid slices found
