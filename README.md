@@ -63,15 +63,15 @@ The reported results were produced with Python 3.13, pandas 3.0, NumPy 2.5, SciP
 ## Repository layout
 ```
 .
-├── mmcsd_analysis.py          ← start here: the complete statistical analysis
+├── mmcsd_analysis.py      ← start here
 ├── requirements.txt
-├── data/                      clinical file, master dataset, Synapse file lists
-├── results/                   output of mmcsd_analysis.py (log + Tables 1–3)
-├── figures/                   Figure 2 script and image
-├── segmentations/musclemap/   MuscleMap masks for all 250 patients
-├── qc/                        segmentation QC: 250-page PDFs and the tools that made them
-├── upstream/                  image-processing scripts and intermediate files (MRI → master dataset)
-└── ethics/                    IRB exemption letter
+├── data/                  analysis dataset
+├── results/               tables and log
+├── figures/               Figure 2
+├── segmentations/         MuscleMap masks
+├── qc/                    QC PDFs and tools
+├── upstream/              MRI → dataset
+└── ethics/                IRB letter
 ```
 
 | Path | Contents |
