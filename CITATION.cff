@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below, and cite the MMCSD dataset it is built on."
+title: "Preoperative Deep Cervical Muscle Size and Neck Pain Improvement After Anterior Cervical Surgery"
+type: software
+authors:
+  - family-names: Sreedar
+    given-names: Sidharth
+license: MIT
+repository-code: "https://github.com/sidharthsreedar/Preoperative-Deep-Cervical-Muscle-Size-and-Neck-Pain-Improvement"
+keywords:
+  - cervical spondylotic myelopathy
+  - anterior cervical discectomy and fusion
+  - MRI
+  - MuscleMap
+  - muscle segmentation
+  - neck pain
+references:
+  - type: article
+    authors:
+      - family-names: Yu
+        given-names: Q. S.
+    title: "A multi-modal and multi-view cervical spondylosis imaging dataset"
+    journal: "Scientific Data"
+    volume: 12
+    start: 1080
+    year: 2025
+    doi: 10.1038/s41597-025-05403-z
+  - type: dataset
+    authors:
+      - family-names: Yu
+        given-names: Q. S.
+    title: "MMCSD: Multi-modal and Multi-view Cervical Spondylosis Imaging Dataset"
+    publisher:
+      name: Synapse
+    year: 2024
+    doi: 10.7303/syn63903115

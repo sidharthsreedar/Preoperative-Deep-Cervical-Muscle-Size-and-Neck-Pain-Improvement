@@ -5,3 +5,7 @@ __pycache__/
 *.dcm
 .DS_Store
 desktop.ini
+Thumbs.db
+# local copies of the Synapse T2 images (download them; see README)
+images/
+qc_pages/

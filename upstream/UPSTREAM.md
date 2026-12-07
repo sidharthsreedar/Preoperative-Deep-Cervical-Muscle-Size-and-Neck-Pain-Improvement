@@ -36,4 +36,14 @@ The chain from these CSVs to the results is fully traceable. The mask-to-CSV ste
 - `remap2.py`: remaps the total_mr labels (vertebrae, discs, cord) for the CervAI-X pipeline. The CervAI-X outputs were **not** used for the reported results.
 
 ## Not used for the reported results
-Earlier canal-measure versions (`extract_mscc.py`, `_v3`, `_sagittal`) and the CervAI-X `MSCC.py` produced values that are not in the master dataset.
+- `canal_measures/earlier_versions/`: earlier canal-measure scripts (`extract_mscc.py`, `extract_mscc_v3.py`, `extract_mscc_sagittal.py`) and the output of the first version (`mscc_results.csv`). They produced values that are not in the master dataset. The CervAI-X `MSCC.py` was not used either.
+- `archive/`: earlier working CSVs from the original TRASAG folder. See [`archive/README.md`](archive/README.md).
+
+## Folder map
+| Folder | Contents |
+|---|---|
+| `canal_measures/` | `extract_mscc_final4.py`, its output `mscc_final4.csv` (in the master dataset), `debug_axes.py`, and `earlier_versions/` (not used) |
+| `muscle_metrics/` | Reconstructed MuscleMap mask-to-CSV script, its output, and the check against the originals (`RESULTS.md`) |
+| `intermediate_files/` | The CSVs merged into the master dataset |
+| `totalsegmentator_runs/` | TotalSegmentator batch scripts and logs |
+| `archive/` | Earlier working files, kept for the record only |
